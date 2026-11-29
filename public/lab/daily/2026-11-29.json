@@ -1,0 +1,41 @@
+{
+  "slug": "2026-11-29",
+  "generatedAt": "2026-11-29T17:38:15.533Z",
+  "article": {
+    "title": "Cryptography Incident Review Group",
+    "url": "https://cirg.org/",
+    "source": "cirg.org",
+    "selectedAt": "2026-11-29T17:38:13.281Z",
+    "publishedAt": "2026-11-29T01:10:45.000Z",
+    "hn": {
+      "id": 50683945,
+      "score": 121,
+      "comments": 52
+    }
+  },
+  "takeaways": [],
+  "summary": "The Cryptography Incident Review Group (CIRG) is a collective of leading cryptographers that provides guidance on handling cryptanalytic breakthroughs. By advising on disclosure, stakeholder communication, and resilience planning, CIRG helps the security community mitigate the fallout from emerging attacks.",
+  "keyPoints": [
+    "CIRG is a volunteer‑run body of independent cryptographers; members list affiliations only for identification.",
+    "Its core mission is to shape responsible disclosure practices for new cryptographic breaks.",
+    "The group offers a playbook for notifying affected parties, coordinating patches, and preserving trust in compromised algorithms.",
+    "CIRG invites contributions from researchers and practitioners, emphasizing collaborative resilience over secrecy.",
+    "By standardizing response protocols, CIRG aims to reduce market disruption and accelerate the transition to stronger primitives."
+  ],
+  "rewrite": {
+    "title": "CIRG: Guiding Crypto Breach Responses",
+    "body": "The Cryptography Incident Review Group (CIRG) brings together top‑tier cryptographers to navigate the increasingly complex landscape of cryptanalytic advances. Rather than leaving organizations to scramble after a breakthrough, CIRG offers a structured framework for responsible disclosure, clear communication with impacted parties, and strategic planning for cryptographic resilience.\n\nMembers operate in a personal capacity, with their institutional ties disclosed solely for transparency. This independence helps the group maintain an unbiased stance when advising on sensitive incidents. Their guidance covers the entire incident lifecycle: from the moment a vulnerability is identified, through coordinated public announcements, to the rollout of mitigations or algorithm migrations.\n\nCIRG’s playbook stresses early, coordinated notification to vendors, standards bodies, and end‑users, aiming to limit the window of exploitation. By fostering a collaborative response, the group hopes to preserve confidence in the broader cryptographic ecosystem and prevent panic‑driven market reactions. The initiative also serves as a knowledge‑sharing hub, inviting contributions from researchers who discover new attacks or develop countermeasures.\n\nThe broader implication is a more disciplined, predictable reaction to cryptographic failures, which can accelerate the adoption of stronger primitives and reduce the economic impact of breaches. As cryptanalysis techniques evolve, CIRG’s role could become a cornerstone of industry‑wide risk management, ensuring that the transition away from compromised algorithms is swift, transparent, and minimally disruptive.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 365
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
