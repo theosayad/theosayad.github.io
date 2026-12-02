@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-02",
+  "generatedAt": "2026-12-02T06:45:54.296Z",
+  "article": {
+    "title": "Cryptopocalypse",
+    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "source": "argmin.net",
+    "selectedAt": "2026-12-02T06:45:51.437Z",
+    "publishedAt": "2026-12-01T15:37:49.000Z",
+    "hn": {
+      "id": 50716305,
+      "score": 567,
+      "comments": 302
+    }
+  },
+  "takeaways": [],
+  "summary": "A wave of speculation that AI labs had cracked 2048‑bit RSA was sparked by a misread of a theoretical quantum‑algorithm paper from Anthropic. The algorithm, which would need a quantum computer larger than the observable universe, offers no practical threat to current encryption, underscoring how hype can distort technical realities.",
+  "keyPoints": [
+    "1994: Peter Shor showed a polynomial‑time quantum algorithm could factor RSA‑based keys, but usable quantum hardware never materialized.",
+    "Nov 26, 2024: Scott Aaronson’s blog post hinted AI labs possessed “bombshell” cryptographic breakthroughs, igniting rumors on social media.",
+    "Nov 16, 2024: Anthropic presented a “galactic” quasipolynomial‑time quantum algorithm that breaks a niche post‑quantum scheme, requiring more qubits than atoms in the universe.",
+    "Mainstream outlets (The Guardian) and figures like Elon Musk amplified the claim, suggesting imminent global chaos.",
+    "The result is purely theoretical; without a physically realizable quantum computer, RSA‑2048 and most public‑key systems remain secure.",
+    "The episode highlights the danger of treating speculative research as an immediate security emergency."
+  ],
+  "rewrite": {
+    "title": "Quantum Rumors, Not Reality: RSA Safe for Now",
+    "body": "In late November 2024 a cascade of headlines claimed that AI companies had finally broken 2048‑bit RSA, the backbone of internet security. The spark came from a blog post by quantum‑computing theorist Scott Aaronson, who wrote that AI labs were sitting on “bombshell” mathematical results. Within days, the story was echoed by the Guardian, retweeted by Elon Musk, and turned into a panic‑selling narrative about an imminent cryptographic apocalypse.\n\nThe reality emerged when Anthropic, an AI research firm, released the paper that had inspired the rumors. Their work described a quasipolynomial‑time quantum algorithm that could defeat a very specific post‑quantum encryption proposal. The authors themselves qualified the result as “galactic”: it would need a quantum processor with more bits than there are atoms in the observable universe, a device that does not exist and is not expected to be built any time soon. In other words, the algorithm is a mathematical curiosity, not a practical attack vector.\n\nShor’s 1994 breakthrough already demonstrated that a sufficiently powerful quantum computer could factor RSA keys, but the hardware gap has only widened. Today’s quantum hardware can factor numbers no larger than 15, and scaling to the millions of qubits required for RSA‑2048 remains a distant, perhaps impossible, goal. The Anthropic paper therefore adds nothing new to the security landscape; it merely confirms that certain exotic schemes are vulnerable in principle, not in practice.\n\nThe episode serves as a cautionary tale about the feedback loop between speculative research, media amplification, and market reactions. Overstating theoretical results can generate unnecessary panic, distract from genuine security work, and give undue credibility to entities that profit from fear. Until quantum computers of astronomical scale become a reality, the existing public‑key infrastructure remains robust.\n\nStakeholders should focus on measured risk assessment rather than sensational headlines, and treat theoretical breakthroughs as one input among many in long‑term cryptographic planning.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 7036
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
