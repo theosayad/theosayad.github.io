@@ -1,13 +1,13 @@
 {
-  "title": "Cryptopocalypse",
-  "url": "https://www.argmin.net/p/cryptopocalypse",
-  "source": "argmin.net",
-  "selectedAt": "2026-12-02T06:45:51.437Z",
-  "publishedAt": "2026-12-01T15:37:49.000Z",
+  "title": "NSA advises immediate transition to post-quantum cryptography",
+  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+  "source": "nsa.gov",
+  "selectedAt": "2026-12-03T11:14:43.563Z",
+  "publishedAt": "2026-12-02T15:52:27.000Z",
   "hn": {
-    "id": 50716305,
-    "score": 567,
-    "comments": 302
+    "id": 50730738,
+    "score": 2326,
+    "comments": 1138
   },
   "rationale": "Auto-picked via HN search across finance keywords."
 }

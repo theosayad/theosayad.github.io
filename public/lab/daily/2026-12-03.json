@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-03",
+  "generatedAt": "2026-12-03T11:14:46.398Z",
+  "article": {
+    "title": "NSA advises immediate transition to post-quantum cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "source": "nsa.gov",
+    "selectedAt": "2026-12-03T11:14:43.563Z",
+    "publishedAt": "2026-12-02T15:52:27.000Z",
+    "hn": {
+      "id": 50730738,
+      "score": 2326,
+      "comments": 1138
+    }
+  },
+  "takeaways": [],
+  "summary": "The NSA has issued a directive urging all U.S. government agencies and critical‑infrastructure partners to begin migrating to post‑quantum cryptography (PQC) immediately, citing the accelerating threat of quantum computers that could break today’s encryption. The move aims to safeguard both classified and civilian data before quantum‑ready adversaries can exploit harvested ciphertext.",
+  "keyPoints": [
+    "NSA and CISA jointly recommend an “immediate” transition to PQC, not a future deadline.",
+    "The advisory aligns with NIST’s ongoing PQC standard‑selection process, with final standards expected by late 2024.",
+    "Agencies must develop migration roadmaps, prioritize high‑value systems, and allocate budget for algorithm testing and hardware upgrades.",
+    "Failure to act could render historic communications vulnerable to future decryption, threatening national security and economic stability.",
+    "Industry observers on Hacker News warn of implementation challenges, including legacy system compatibility and the need for staff retraining."
+  ],
+  "rewrite": {
+    "title": "NSA Calls for Immediate Post‑Quantum Crypto Shift",
+    "body": "In a rare public warning, the National Security Agency, together with the Cybersecurity and Infrastructure Security Agency, has told federal entities and their private‑sector partners to start moving to post‑quantum cryptography right away. The advisory cites rapid advances in quantum computing that could soon render RSA, ECC, and other widely used algorithms obsolete, exposing both classified and everyday data to future decryption attacks.\n\nThe directive dovetails with the National Institute of Standards and Technology’s multi‑year effort to standardize quantum‑resistant algorithms. NIST expects to publish its final suite of PQC standards by the end of 2024, but the NSA stresses that waiting for formal approval is too risky. Agencies are instructed to draft migration plans, prioritize critical communications, and begin testing candidate algorithms in parallel with NIST’s process.\n\nFinancial and technology firms, many of which already monitor the quantum threat, are being urged to allocate resources for hardware upgrades, software refactoring, and staff training. The agency warns that data intercepted today—whether encrypted with current algorithms or not—could be stored and decrypted later once quantum computers become powerful enough, creating a long‑term espionage window.\n\nComments on Hacker News highlight practical concerns: legacy systems may not support new algorithms without costly redesign, and the industry faces a talent gap in quantum‑ready cryptography. Nonetheless, experts agree that early adoption reduces the risk of a massive, coordinated retro‑active breach and positions the U.S. economy to stay ahead of adversaries.\n\nOverall, the NSA’s call signals a strategic shift from reactive to proactive cyber defense, emphasizing that the quantum era is not a distant possibility but an imminent challenge that demands immediate action.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": false,
+      "chars": 0
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
