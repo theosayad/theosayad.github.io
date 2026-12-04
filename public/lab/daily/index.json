@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-03T11:14:46.399Z",
+  "updatedAt": "2026-12-04T17:51:22.857Z",
   "items": [
+    {
+      "slug": "2026-12-04",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "source": "eastsidewatch.com",
+      "selectedAt": "2026-12-04T17:51:19.901Z",
+      "publishedAt": "2026-12-03T20:58:47.000Z",
+      "hn": {
+        "id": 50752383,
+        "score": 255,
+        "comments": 236
+      }
+    },
     {
       "slug": "2026-12-03",
       "title": "NSA advises immediate transition to post-quantum cryptography",
@@ -662,19 +675,6 @@
         "id": 50068508,
         "score": 105,
         "comments": 79
-      }
-    },
-    {
-      "slug": "2026-10-12",
-      "title": "Hackers activate automatic defrosting accross European supermarket fridges",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/unprecedented-cyberattack-cripples-supermarket-fridges-across-europe-as-hackers-activate-automatic-defrosting-delivery-and-store-prices-also-impacted-by-incident",
-      "source": "tomshardware.com",
-      "selectedAt": "2026-10-12T18:52:56.980Z",
-      "publishedAt": "2026-10-12T12:16:42.000Z",
-      "hn": {
-        "id": 50055304,
-        "score": 138,
-        "comments": 287
       }
     }
   ]

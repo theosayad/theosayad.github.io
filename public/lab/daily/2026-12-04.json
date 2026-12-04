@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-04",
+  "generatedAt": "2026-12-04T17:51:22.856Z",
+  "article": {
+    "title": "Redmond WA Police secretly implemented AI mass surveillance",
+    "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+    "source": "eastsidewatch.com",
+    "selectedAt": "2026-12-04T17:51:19.901Z",
+    "publishedAt": "2026-12-03T20:58:47.000Z",
+    "hn": {
+      "id": 50752383,
+      "score": 255,
+      "comments": 236
+    }
+  },
+  "takeaways": [],
+  "summary": "Redmond Police secretly launched a city‑wide AI surveillance system, AXON FUSUS, linking 115 upgraded traffic cameras to a Real‑Time Information Center (RTIC) before Oct. 17 2025. The move violates the department’s own transparency policies and raises serious privacy concerns about continuous tracking and data retention.",
+  "keyPoints": [
+    "115 traffic cameras now feed high‑resolution video into AXON FUSUS, enabling 24/7 ALPR and custom AI alerts (e.g., “person in blue coat”).",
+    "RTIC was activated before 10/17/2025, referenced only in a 10/21/2025 committee memo; the police chief omitted it at the public hearing.",
+    "A March 10 2026 technology briefing claimed the upgrade added no new surveillance capability, despite the new AI functions.",
+    "Policy §341 mandates public disclosure and outreach, yet the AXON system is absent from the city’s official technology list and no community education has occurred.",
+    "30‑day video retention allows “pattern‑of‑life” profiling; a wrongful arrest linked to an ALPR error illustrates the risk."
+  ],
+  "rewrite": {
+    "title": "Redmond Police Deploy Secret AI Surveillance Network",
+    "body": "In late 2025 Redmond’s police department quietly activated a Real‑Time Information Center (RTIC) that integrates 115 upgraded traffic cameras into the AXON FUSUS platform. The system streams high‑resolution video around the clock and applies artificial‑intelligence modules such as Automatic License Plate Recognition (ALPR) and custom “Sentry” rules that can flag specific objects or appearances—down to a person wearing a blue coat. While the city’s 2026 technology update framed the upgrade as a routine enhancement, the added AI capabilities fundamentally expand surveillance reach beyond the previously disclosed functions.\n\nThe deployment runs counter to the department’s own policy §341, which obliges the agency to be transparent about technology use and to conduct community outreach. Neither the AXON system nor the RTIC appears on the public technology inventory hosted on redmond.gov, and no outreach was reported. The lack of disclosure was highlighted during a public hearing where Police Chief Darrell Lowe failed to mention the RTIC’s activation, despite a committee memo dated 10/21/2025 noting its existence.\n\nWith a 30‑day retention window, the continuous video feed can construct detailed “pattern‑of‑life” profiles for any resident, raising the specter of innocent individuals becoming suspects for routine deviations. A recent wrongful arrest tied to an ALPR misread underscores the tangible risks of unchecked AI monitoring. The controversy echoes earlier privacy battles over Flock cameras, which the City Council eventually removed. Residents concerned about privacy can influence future policy by applying for two open council seats between Nov. 30 and Dec. 14, 2026.\n\nThe Redmond case illustrates how municipal law‑enforcement agencies can sidestep transparency requirements, leveraging commercial AI tools to expand surveillance capabilities without public consent, potentially inviting legal challenges and eroding community trust.",
+    "disclaimer": "AI-assisted rewrite based on extracted text and discussion signals."
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 3924
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
