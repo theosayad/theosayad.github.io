@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-04T17:51:22.857Z",
+  "updatedAt": "2026-12-05T17:52:44.843Z",
   "items": [
+    {
+      "slug": "2026-12-05",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "source": "blog.euhe.eu",
+      "selectedAt": "2026-12-05T17:52:41.322Z",
+      "publishedAt": "2026-12-05T10:43:18.000Z",
+      "hn": {
+        "id": 50772179,
+        "score": 176,
+        "comments": 92
+      }
+    },
     {
       "slug": "2026-12-04",
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
@@ -662,19 +675,6 @@
         "id": 50084838,
         "score": 78,
         "comments": 78
-      }
-    },
-    {
-      "slug": "2026-10-13",
-      "title": "Crypto thieves sell hardware wallets with secret eSIM",
-      "url": "https://www.heise.de/en/news/Crypto-thieves-sell-hardware-wallets-with-secret-eSIM-11485188.html",
-      "source": "heise.de",
-      "selectedAt": "2026-10-13T16:52:10.907Z",
-      "publishedAt": "2026-10-13T08:34:12.000Z",
-      "hn": {
-        "id": 50068508,
-        "score": 105,
-        "comments": 79
       }
     }
   ]

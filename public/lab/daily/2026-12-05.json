@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-05",
+  "generatedAt": "2026-12-05T17:52:44.841Z",
+  "article": {
+    "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+    "source": "blog.euhe.eu",
+    "selectedAt": "2026-12-05T17:52:41.322Z",
+    "publishedAt": "2026-12-05T10:43:18.000Z",
+    "hn": {
+      "id": 50772179,
+      "score": 176,
+      "comments": 92
+    }
+  },
+  "takeaways": [],
+  "summary": "A buyer of a used Telstra 5G Modem 2 discovered that the device was pre‑installed with a Tailscale client that connected it to a stranger’s network as an exit node, exposing the home LAN and providing password‑less root access. The incident highlights the hidden risks in second‑hand routers that run vendor‑modified firmware and underscores the need for thorough firmware audits and clean‑room flashing.",
+  "keyPoints": [
+    "Late November 2026: a used Telstra 5G Modem 2 (Arcadyan AW1000 Ultra) was purchased on Bazoš.cz for €160 (~4,000 CZK).",
+    "The router’s read‑only firmware already contained Tailscale, which auto‑joined a tailnet and advertised the buyer’s 192.168.1.0/24 subnet as an exit node.",
+    "The device was named with the buyer’s surname the same day the purchase inquiry was made, indicating a manual backdoor setup.",
+    "Four userspace binaries (modem_status, modem_webapi, tailscaled, xray) were packed with a custom HNXYWIFI marker, and scripts could fetch and execute code from a public GitHub repo.",
+    "Root access was available over any Wi‑Fi interface, and firewall rules allowed unrestricted traffic from the Tailscale interface.",
+    "The author mitigated the risk by wiping the firmware above the bootloader and flashing official OpenWrt 25.12 with a minimal Linux 6.12 port, but warned that stock utilities could still erase IMEI or RF calibration if misused."
+  ],
+  "rewrite": {
+    "title": "Second‑Hand 5G Router Hijacked via Tailscale Backdoor",
+    "body": "In late November 2026 a tech enthusiast bought a used Telstra 5G Modem 2 (Arcadyan AW1000 Ultra) on the Czech marketplace Bazoš.cz for €160. The unit, originally supplied by Telstra and later repurposed for European carriers, arrived already linked to a stranger’s Tailscale network. The router presented itself as an exit node, broadcasting the buyer’s home LAN (192.168.1.0/24) as a routable subnet and disabling key expiration, effectively handing the attacker unfettered access to internal devices.\n\nThe backdoor was not a one‑off script; it was baked into the read‑only root filesystem. A Tailscale interface (tailscale0) existed from the moment the seller responded to the buyer’s inquiry on 25 November, and the device’s hostname incorporated the buyer’s surname, suggesting the attacker manually edited the tailnet configuration after seeing the inquiry. Seven other devices shared the same tailnet, including three identical routers, all acting as exit nodes. The firmware also contained a password‑less root shell listening on every interface and a set of binaries marked with the custom HNXYWIFI signature.\n\nFurther inspection revealed a script that periodically pulled code from a public GitHub repository, providing a persistent remote‑code‑execution channel. While no kernel‑level spyware was found, the combination of unrestricted Tailscale firewall rules and the ability to execute arbitrary code posed a severe risk to any network the router joined. The author responded by dumping all partitions, hashing the data for evidence, and then wiping the device above the bootloader. An official OpenWrt 25.12 image and a minimal Linux 6.12 port were flashed, leaving only the essential vendor blobs for the 5G modem.\n\nThe episode underscores a broader security concern: second‑hand networking gear often ships with vendor‑customized firmware that can embed covert access mechanisms. Buyers should assume any pre‑installed software could be malicious, perform full firmware dumps, and consider flashing a trusted open‑source OS. Failure to do so can expose home networks to external actors, compromise privacy, and even allow destructive actions such as IMEI or RF‑calibration erasure.\n\nFor those who already own similar devices, the author provides a detailed FINDINGS.md guide on GitHub (dpusta/telstra-5g-modem-2) outlining how to verify the presence of the Tailscale backdoor and safely replace the firmware.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 5594
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
