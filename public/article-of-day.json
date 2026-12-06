@@ -1,13 +1,13 @@
 {
-  "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-  "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-  "source": "blog.euhe.eu",
-  "selectedAt": "2026-12-05T17:52:41.322Z",
-  "publishedAt": "2026-12-05T10:43:18.000Z",
+  "title": "Cryptography rumors are getting more specific",
+  "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+  "source": "johndcook.com",
+  "selectedAt": "2026-12-06T17:45:50.261Z",
+  "publishedAt": "2026-12-05T20:59:58.000Z",
   "hn": {
-    "id": 50772179,
-    "score": 176,
-    "comments": 92
+    "id": 50777765,
+    "score": 247,
+    "comments": 152
   },
   "rationale": "Auto-picked via HN search across finance keywords."
 }

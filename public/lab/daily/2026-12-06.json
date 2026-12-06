@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-06",
+  "generatedAt": "2026-12-06T17:45:52.788Z",
+  "article": {
+    "title": "Cryptography rumors are getting more specific",
+    "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+    "source": "johndcook.com",
+    "selectedAt": "2026-12-06T17:45:50.261Z",
+    "publishedAt": "2026-12-05T20:59:58.000Z",
+    "hn": {
+      "id": 50777765,
+      "score": 247,
+      "comments": 152
+    }
+  },
+  "takeaways": [],
+  "summary": "Rumors are circulating that a new algorithm may cut the effective security of a 256‑bit elliptic‑curve key from 128 bits to roughly 85 bits, while RSA remains unchanged. If true, the impact would be a steep rise in the cost of attacking ECC‑based systems, but not an immediate break.",
+  "keyPoints": [
+    "Speculation: a novel attack could reduce N‑bit ECC security from N/2 to N/3 bits.",
+    "256‑bit curves (e.g., secp256k1) would drop from 128‑bit to ~85‑bit security, still requiring massive computational effort.",
+    "Energy‑based estimates place a successful attack in the $10 M–$1 B range, comparable to boiling a large lake.",
+    "Bitcoin researcher Justin Drake advises holders of <$10 M in assets that no immediate action is needed.",
+    "NSA’s long‑standing recommendation to use P‑384 aligns with the new security model, delivering 128‑bit strength under the rumored reduction."
+  ],
+  "rewrite": {
+    "title": "New ECC Attack May Slash Security Margins",
+    "body": "In recent weeks, the cryptographic community has moved from vague claims of broken encryption to a more concrete, albeit unverified, rumor: a fresh algorithm could lower the security of an N‑bit elliptic‑curve key from the traditional N/2 bits to N/3 bits. For the widely deployed 256‑bit curves that underpin Bitcoin and many TLS implementations, this would translate to an effective security level of about 85 bits instead of the expected 128 bits. While 85 bits still represents a formidable barrier—requiring energy on the order of boiling a lake and costing anywhere from ten million to a billion dollars—the reduction is significant enough to prompt reassessment of risk models.\n\nThe speculation does not affect RSA, which continues to be judged on its own hardness assumptions. Notably, the National Security Agency has long advised migration to the P‑384 curve; under the rumored downgrade, a 384‑bit key would retain roughly 128 bits of security, matching the original promise of 256‑bit keys. This alignment may explain why the NSA has advocated the larger curve for years, possibly anticipating such advances.\n\nBitcoin security analyst Justin Drake has weighed in, reassuring users with less than $10 million in holdings that their wallets remain safe for now. His stance reflects a pragmatic view: the cost of mounting a full‑scale attack on the elliptic‑curve signatures used by Bitcoin exceeds the value most individual users would risk. The broader implication is a push for organizations to adopt higher‑bit curves sooner rather than later, especially for high‑value assets, to stay ahead of any future breakthroughs.\n\nDiscussion on Hacker News underscores the community’s cautious optimism—recognizing the potential shift without declaring ECC \"broken\" in the colloquial sense. The consensus is to monitor the claim, adjust key‑size policies where feasible, and avoid panic‑driven migrations.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 2969
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
