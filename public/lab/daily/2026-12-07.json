@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-07",
+  "generatedAt": "2026-12-07T22:42:53.038Z",
+  "article": {
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "source": "krebsonsecurity.com",
+    "selectedAt": "2026-12-07T22:42:50.010Z",
+    "publishedAt": "2026-12-07T15:19:41.000Z",
+    "hn": {
+      "id": 50796259,
+      "score": 154,
+      "comments": 57
+    }
+  },
+  "takeaways": [],
+  "summary": "U.S. lawmakers are probing the data‑security practices of ID‑verification vendors after a breach at IDScan.net exposed scans of more than 153 million driver’s licenses. A parallel study found most kiosk providers hide or omit image‑retention policies, leaving privacy safeguards to customers and integrators.",
+  "keyPoints": [
+    "IDScan.net breach disclosed on Sep 1 2026, leaking scans of 153 M+ licenses from the U.S. and Canada.",
+    "Scans were sold on the darknet via the “Nexus” service, which listed high‑profile officials and offered infrared/ultraviolet images usable for sophisticated forgeries.",
+    "Vendor ecosystem processes roughly 22 M scans a month across ~30 000 North American locations, with default retention rather than transient use.",
+    "Study of 24+ vendors shows tokenized or pass‑through modes exist but are buried in docs or limited to premium plans.",
+    "State laws vary: Illinois requires immediate deletion for age‑verification, Texas imposes a one‑year limit for biometrics, Washington uses a “reasonably necessary” standard, and Arizona’s HB 2112 bans retention for adult‑site checks.",
+    "Congressional letters call for zero‑trust architectures, proactive vulnerability reviews, and minimal PII collection and storage."
+  ],
+  "rewrite": {
+    "title": "Congress Scrutinizes ID‑Verification Data Practices",
+    "body": "In early September 2026, KrebsOnSecurity revealed that IDScan.net had suffered a massive breach, exposing digital scans of more than 153 million driver’s licenses from the United States and Canada. The stolen images were quickly repackaged into a darknet marketplace called “Nexus,” which advertised infrared and ultraviolet scans capable of bypassing automated document readers. Among the victims were senior U.S. officials, underscoring the breach’s national‑security implications.\n\nThe incident has prompted bipartisan inquiries in both the House and Senate. Lawmakers cited the breach’s scale in letters to the industry, urging firms to adopt zero‑trust network designs, conduct regular vulnerability assessments, and limit the collection, retention, and sharing of personally identifiable information. Their focus reflects a broader concern: a recent analysis of over two dozen ID‑verification kiosk vendors found that most do not publicly disclose how long scanned images are stored, and many default to indefinite retention unless customers purchase higher‑tier plans that enable tokenized or pass‑through processing.\n\nOperational data from the sector highlights the magnitude of the risk. A leading provider processes roughly 22 million scans each month across about 30 000 locations, yet its default configuration treats each scan as a permanent record rather than a transient input for a yes/no verification. This architectural choice, combined with the sheer volume of scans, creates a fertile environment for large‑scale data leaks.\n\nState regulators are responding unevenly. Illinois mandates immediate deletion of verification images for dispensaries, while Texas imposes a one‑year destruction deadline only for biometric data, not for license photographs. Washington’s guidance limits retention to “reasonably necessary,” and Arizona’s HB 2112 uniquely prohibits any retention for adult‑site age checks. Advocates argue that making deletion the default—and charging for retention—would align vendors’ revenue incentives with stronger privacy outcomes.\n\nCongressional scrutiny, coupled with emerging state legislation, could force a shift toward privacy‑by‑design architectures in the ID‑verification market. If vendors adopt tokenized, no‑store models, the industry may reduce the attack surface that enabled the IDScan.net breach, protecting both consumers and the entities that rely on these verification services.",
+    "disclaimer": "AI-assisted rewrite based on extracted text and discussion signals."
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 9197
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
