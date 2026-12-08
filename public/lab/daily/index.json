@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-07T22:42:53.039Z",
+  "updatedAt": "2026-12-08T21:16:22.690Z",
   "items": [
+    {
+      "slug": "2026-12-08",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "discuss.hashicorp.com",
+      "selectedAt": "2026-12-08T21:16:20.055Z",
+      "publishedAt": "2026-12-08T12:57:15.000Z",
+      "hn": {
+        "id": 50807594,
+        "score": 722,
+        "comments": 311
+      }
+    },
     {
       "slug": "2026-12-07",
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -662,19 +675,6 @@
         "id": 50124251,
         "score": 227,
         "comments": 197
-      }
-    },
-    {
-      "slug": "2026-10-16",
-      "title": "BIPM decides to stop adding leap seconds to UTC",
-      "url": "https://www.bipm.org/en/cgpm-2026/resolution-5",
-      "source": "bipm.org",
-      "selectedAt": "2026-10-16T13:53:01.249Z",
-      "publishedAt": "2026-10-15T16:11:36.000Z",
-      "hn": {
-        "id": 50105777,
-        "score": 228,
-        "comments": 114
       }
     }
   ]

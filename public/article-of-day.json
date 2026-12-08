@@ -1,13 +1,13 @@
 {
-  "title": "Lawmakers Probe Data Security at ID Verification Firms",
-  "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-  "source": "krebsonsecurity.com",
-  "selectedAt": "2026-12-07T22:42:50.010Z",
-  "publishedAt": "2026-12-07T15:19:41.000Z",
+  "title": "Security Update Regarding HashiCorp CI Systems",
+  "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+  "source": "discuss.hashicorp.com",
+  "selectedAt": "2026-12-08T21:16:20.055Z",
+  "publishedAt": "2026-12-08T12:57:15.000Z",
   "hn": {
-    "id": 50796259,
-    "score": 154,
-    "comments": 57
+    "id": 50807594,
+    "score": 722,
+    "comments": 311
   },
   "rationale": "Auto-picked via HN search across finance keywords."
 }

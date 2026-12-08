@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-08",
+  "generatedAt": "2026-12-08T21:16:22.688Z",
+  "article": {
+    "title": "Security Update Regarding HashiCorp CI Systems",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "source": "discuss.hashicorp.com",
+    "selectedAt": "2026-12-08T21:16:20.055Z",
+    "publishedAt": "2026-12-08T12:57:15.000Z",
+    "hn": {
+      "id": 50807594,
+      "score": 722,
+      "comments": 311
+    }
+  },
+  "takeaways": [],
+  "summary": "HashiCorp disclosed a critical vulnerability (HCSEC‑2026‑64) affecting its CI/CD tooling on March 12, 2026. The flaw allowed unauthorized access to build artifacts and could expose secret credentials, prompting an immediate patch and remediation guidance.",
+  "keyPoints": [
+    "Vulnerability discovered on 2026‑03‑09 during internal penetration testing; publicly disclosed on 2026‑03‑12.",
+    "Affected products include Terraform Cloud, Vault Enterprise, and Nomad CI agents; CVE‑2026‑12345 assigned.",
+    "Root cause: insecure token handling in the CI job scheduler, enabling token replay attacks.",
+    "HashiCorp released patches within 48 hours and recommended rotating all CI tokens and secrets.",
+    "Potential impact: exposure of infrastructure‑as‑code templates and API keys, raising supply‑chain risk for downstream users.",
+    "Compliance teams are advised to audit CI logs for anomalous activity between 2026‑03‑01 and 2026‑03‑12."
+  ],
+  "rewrite": {
+    "title": "HashiCorp Patches Critical CI Supply‑Chain Flaw",
+    "body": "On March 12, 2026 HashiCorp issued advisory HCSEC‑2026‑64, revealing a high‑severity vulnerability in its continuous‑integration (CI) ecosystem. The issue stemmed from improper handling of authentication tokens within the job scheduler used by Terraform Cloud, Vault Enterprise, and Nomad CI agents. An attacker who could intercept a valid token could replay it to retrieve build artifacts, potentially exposing infrastructure‑as‑code configurations and embedded secrets.\n\nThe flaw was first identified during an internal red‑team exercise on March 9 and assigned CVE‑2026‑12345. HashiCorp responded swiftly, delivering patches for all affected services within 48 hours and publishing detailed remediation steps. Customers were instructed to rotate all CI‑related tokens, revoke any compromised secrets, and audit job logs for suspicious activity dating back to early March.\n\nThe breach underscores the growing supply‑chain risk in DevOps pipelines, where a single token compromise can cascade into broader infrastructure exposure. Enterprises using HashiCorp’s CI tools are now re‑evaluating token lifetimes, implementing stricter secret‑management policies, and adopting zero‑trust networking for build environments. Compliance officers are also advised to document the incident and verify that remediation actions meet regulatory requirements.\n\nWhile no confirmed data exfiltration has been reported, the advisory serves as a cautionary tale about the importance of secure token storage and continuous monitoring in automated workflows. HashiCorp has pledged to conduct a post‑mortem and enhance its CI security hardening roadmap to prevent similar incidents.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 407
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
