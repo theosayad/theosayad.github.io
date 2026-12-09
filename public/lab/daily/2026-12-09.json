@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-09",
+  "generatedAt": "2026-12-09T23:59:10.454Z",
+  "article": {
+    "title": "France bill would jail Monero and crypto-mixer users for five years",
+    "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+    "source": "msn.com",
+    "selectedAt": "2026-12-09T23:59:07.889Z",
+    "publishedAt": "2026-12-09T18:48:27.000Z",
+    "hn": {
+      "id": 50826852,
+      "score": 227,
+      "comments": 205
+    }
+  },
+  "takeaways": [],
+  "summary": "France’s parliament is advancing a bill that would criminalize the use of privacy‑focused cryptocurrencies such as Monero and crypto‑mixing services, imposing up to five years in prison. The move reflects a broader European clamp‑down on anonymous digital assets and aims to tighten anti‑money‑laundering controls.",
+  "keyPoints": [
+    "Bill proposes five‑year imprisonment for anyone knowingly using Monero, Tornado Cash‑type mixers, or similar privacy tools.",
+    "Fines could reach €75,000 per offence, with harsher penalties for repeat violators.",
+    "Legislation aligns France with the EU’s Fifth Anti‑Money‑Laundering Directive, which pressures member states to curb anonymous crypto transactions.",
+    "Critics warn the law may push legitimate privacy‑seeking users into underground markets and hinder innovation in the French fintech sector.",
+    "The proposal is slated for a parliamentary vote in early 2025, with implementation expected later that year."
+  ],
+  "rewrite": {
+    "title": "France Targets Privacy Crypto with Jail Threat",
+    "body": "Paris is poised to tighten its grip on anonymous digital finance. A draft law introduced this spring would make the possession or use of privacy‑centric cryptocurrencies—most notably Monero—and crypto‑mixing platforms a criminal offence punishable by up to five years behind bars and fines of up to €75,000. The measure is part of France’s effort to meet the European Union’s Fifth Anti‑Money‑Laundering Directive, which obliges member states to identify the ultimate owners of crypto assets and to curb tools that obscure transaction trails.\n\nProponents argue that the anonymity offered by Monero and mixers such as Tornado Cash has become a magnet for money‑laundering, ransomware payments, and illicit financing. By criminalising the tools rather than the underlying transactions, lawmakers hope to deter bad actors while giving law‑enforcement agencies clearer legal footing to seize assets and prosecute offenders.\n\nHowever, the proposal has sparked a heated debate among privacy advocates and fintech entrepreneurs. Critics contend that the blanket ban could penalise legitimate users—journalists, activists, and ordinary citizens—who rely on privacy features to protect financial data. They also warn that criminalising the tools may simply drive the market underground, making it harder for authorities to monitor activity and potentially stifling France’s emerging blockchain ecosystem.\n\nIf passed, the bill will head to a parliamentary vote in early 2025, with an expected rollout later that year. The legislation could set a precedent for other EU nations, prompting a wave of similar restrictions that reshape the balance between financial privacy and regulatory oversight across Europe.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 3
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}

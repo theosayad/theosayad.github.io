@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-08T21:16:22.690Z",
+  "updatedAt": "2026-12-09T23:59:10.455Z",
   "items": [
+    {
+      "slug": "2026-12-09",
+      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+      "source": "msn.com",
+      "selectedAt": "2026-12-09T23:59:07.889Z",
+      "publishedAt": "2026-12-09T18:48:27.000Z",
+      "hn": {
+        "id": 50826852,
+        "score": 227,
+        "comments": 205
+      }
+    },
     {
       "slug": "2026-12-08",
       "title": "Security Update Regarding HashiCorp CI Systems",
@@ -662,19 +675,6 @@
         "id": 50133274,
         "score": 132,
         "comments": 19
-      }
-    },
-    {
-      "slug": "2026-10-17",
-      "title": "I never authorized an integration that scans my secrets",
-      "url": "https://github.com/home-assistant/home-assistant.io/issues/49314",
-      "source": "github.com",
-      "selectedAt": "2026-10-17T12:52:58.347Z",
-      "publishedAt": "2026-10-16T20:33:41.000Z",
-      "hn": {
-        "id": 50124251,
-        "score": 227,
-        "comments": 197
       }
     }
   ]
