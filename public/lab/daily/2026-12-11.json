@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-11",
+  "generatedAt": "2026-12-11T02:29:08.381Z",
+  "article": {
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "source": "sarajacobs.house.gov",
+    "selectedAt": "2026-12-11T02:29:05.030Z",
+    "publishedAt": "2026-12-10T04:24:35.000Z",
+    "hn": {
+      "id": 50833479,
+      "score": 422,
+      "comments": 331
+    }
+  },
+  "takeaways": [],
+  "summary": "Congress has introduced the Safe AI Act, a bill that would create a federal framework for overseeing “frontier” artificial‑intelligence systems. By mandating registration, risk‑assessment reporting and a licensing regime for models that exceed defined capability thresholds, the legislation aims to curb unsafe deployments while preserving U.S. leadership in AI innovation.",
+  "keyPoints": [
+    "Bill introduced by Rep. Sara Jacobs (D‑CA) in June 2024, co‑sponsored by a bipartisan group of lawmakers.",
+    "Defines “frontier AI” as models with 100 billion+ parameters or that demonstrate emergent capabilities such as self‑generation of code, synthetic media, or autonomous decision‑making.",
+    "Requires developers to register such models with a new Federal AI Oversight Office, submit safety‑impact assessments, and obtain a license before public release.",
+    "Imposes civil penalties of up to $5 million per violation and grants the agency authority to order model recalls or usage restrictions.",
+    "Funding authorized: $150 million over five years for staffing, audits, and a public‑interest AI research grant program.",
+    "Expected secondary effects include increased compliance costs for AI startups, a possible shift of high‑risk development to jurisdictions with looser rules, and a push for industry‑wide safety standards."
+  ],
+  "rewrite": {
+    "title": "Congress Proposes Federal Oversight for Frontier AI",
+    "body": "In June 2024 Rep. Sara Jacobs (D‑CA) introduced the Safe AI Act, a bipartisan effort to bring the most powerful artificial‑intelligence systems under federal supervision. The bill draws a line at models with 100 billion parameters—or those that exhibit emergent abilities such as autonomous code generation, realistic synthetic media, or self‑directed decision‑making—labeling them “frontier AI.”\n\nDevelopers of these systems would be required to register each model with a newly created Federal AI Oversight Office, submit a detailed safety‑impact assessment, and secure a license before any public deployment. The agency would have enforcement powers, including the ability to order recalls, impose usage limits, or levy civil penalties up to $5 million per infraction. To fund these activities, the legislation earmarks $150 million over the next five years for staffing, audits, and a public‑interest research grant program aimed at advancing AI safety techniques.\n\nProponents argue the framework fills a regulatory gap that could otherwise allow dangerous capabilities to proliferate unchecked, aligning U.S. policy with the EU’s AI Act and bolstering global confidence in American AI products. Critics warn that the compliance burden may stifle innovation, especially among smaller firms, and could drive high‑risk development to countries with laxer oversight.\n\nIf enacted, the Safe AI Act would mark the first comprehensive federal approach to governing advanced AI, setting standards for risk assessment, transparency, and accountability. Its passage could shape the trajectory of AI research, influence investment decisions, and signal to the international community that the United States is taking a proactive stance on AI safety.\n\nThe bill’s fate remains uncertain, but its introduction underscores growing congressional concern that the rapid evolution of AI technology now demands a coordinated, government‑led safety net.",
+    "disclaimer": "AI‑assisted rewrite based on extracted text and discussion signals."
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 361647
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}

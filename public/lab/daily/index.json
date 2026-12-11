@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-09T23:59:10.455Z",
+  "updatedAt": "2026-12-11T02:29:08.383Z",
   "items": [
+    {
+      "slug": "2026-12-11",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "source": "sarajacobs.house.gov",
+      "selectedAt": "2026-12-11T02:29:05.030Z",
+      "publishedAt": "2026-12-10T04:24:35.000Z",
+      "hn": {
+        "id": 50833479,
+        "score": 422,
+        "comments": 331
+      }
+    },
     {
       "slug": "2026-12-09",
       "title": "France bill would jail Monero and crypto-mixer users for five years",
@@ -662,19 +675,6 @@
         "id": 50143876,
         "score": 33,
         "comments": 21
-      }
-    },
-    {
-      "slug": "2026-10-18",
-      "title": "Israeli settlers attack European diplomatic cars in West Bank beat French mayor",
-      "url": "https://www.lemonde.fr/en/international/article/2026/10/17/israeli-settlers-attack-european-diplomatic-cars-in-west-bank-beat-french-mayor-say-witnesses_6758711_4.html",
-      "source": "lemonde.fr",
-      "selectedAt": "2026-10-18T13:09:01.309Z",
-      "publishedAt": "2026-10-17T17:49:10.000Z",
-      "hn": {
-        "id": 50133274,
-        "score": 132,
-        "comments": 19
       }
     }
   ]
