@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-12",
+  "generatedAt": "2026-12-12T02:20:51.762Z",
+  "article": {
+    "title": "Stop the STOP CSAM Act",
+    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+    "source": "blog.cryptographyengineering.com",
+    "selectedAt": "2026-12-12T02:20:49.093Z",
+    "publishedAt": "2026-12-11T15:49:40.000Z",
+    "hn": {
+      "id": 50854703,
+      "score": 744,
+      "comments": 235
+    }
+  },
+  "takeaways": [],
+  "summary": "Congress has slipped the STOP CSAM Act into the FY 2027 National Defense Authorization Act, stripping liability protections from tech firms and effectively mandating AI‑driven scanning of all encrypted cloud content. The move could create a de‑facto mass‑surveillance system and raises serious constitutional and privacy concerns.",
+  "keyPoints": [
+    "The STOP CSAM provision is hidden in the FY 2027 NDAA, a bipartisan bill expected to pass both chambers.",
+    "It removes the Fourth‑Amendment‑based shield that currently blocks the government from forcing providers to search user data without a warrant.",
+    "Providers that fail to deploy automated content‑matching tools could be sued by third parties, creating a coercive liability regime.",
+    "The law offers only narrow exemptions for end‑to‑end encrypted traffic, leaving personal backups and private cloud storage vulnerable.",
+    "If enacted, companies would likely roll out AI‑based image‑scanning pipelines that flag potential child‑sexual‑abuse material for manual review and mandatory reporting to NCMEC.",
+    "Public backlash that killed Apple’s voluntary iCloud‑photo scanning plan in 2021 is being sidestepped by using private lawsuits instead of direct legislative mandates."
+  ],
+  "rewrite": {
+    "title": "STOP CSAM Act Threatens Encrypted Cloud Privacy",
+    "body": "A little‑noticed amendment to the FY 2027 National Defense Authorization Act, dubbed the STOP CSAM Act, could upend the legal landscape for encrypted cloud services. By stripping the liability shield that currently protects companies like Apple and Google from government‑mandated content searches, the bill forces providers to adopt automated scanning or face crippling lawsuits from private plaintiffs. The approach sidesteps the Fourth Amendment restriction that bars warrantless searches, turning civil liability into a de‑facto enforcement tool.\n\nThe legislation offers only token exemptions for end‑to‑end encrypted data, meaning that even personal backups stored in the cloud would fall under the new scanning requirement if they contain any child‑sexual‑abuse material. In practice, most providers would likely deploy AI‑driven image‑recognition systems that sift through every photo, flagging matches for human review and mandatory reporting to the National Center for Missing & Exploited Children (NCMEC). While the stated goal is to combat child exploitation, the infrastructure creates a precedent for broader, opaque surveillance that could be expanded to other content categories.\n\nThe strategy mirrors the failed 2021 Apple proposal to scan iCloud photos, which was abandoned after public outcry. This time, lawmakers have hidden the mandate inside a must‑pass defense bill, hoping to avoid the same backlash. Critics on Hacker News note that ordinary Americans overwhelmingly reject such invasive measures, and that the reliance on an NGO (NCMEC) as an intermediary does not shield the government from constitutional scrutiny. If the House lets the bill pass, the United States could set a global benchmark for AI‑powered mass surveillance under the guise of child protection.\n\nStakeholders are urged to contact their representatives—particularly House members Mike Rogers and Adam Smith—before the measure reaches a vote. The window for opposition is narrow, but the potential impact on privacy, innovation, and civil liberties is profound.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 13804
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
