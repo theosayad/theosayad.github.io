@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-13",
+  "generatedAt": "2026-12-13T01:03:14.054Z",
+  "article": {
+    "title": "Critical security update in Home Assistant 2026.12.2",
+    "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+    "source": "home-assistant.io",
+    "selectedAt": "2026-12-13T01:03:10.980Z",
+    "publishedAt": "2026-12-12T17:04:55.000Z",
+    "hn": {
+      "id": 50867211,
+      "score": 149,
+      "comments": 124
+    }
+  },
+  "takeaways": [],
+  "summary": "Home Assistant released version 2026.12.2 to patch critical orjson library flaws disclosed by Trail of Bits on Dec 10, 2026. The update replaces the vulnerable code, restores remote access, and is required for Home Assistant, Music Assistant, and ESPHome.",
+  "keyPoints": [
+    "Trail of Bits disclosed critical orjson vulnerabilities on Dec 10, 2026 that could enable arbitrary code execution via malicious JSON.",
+    "Home Assistant responded with version 2026.12.2, swapping out orjson for the patched fork meteorjson.",
+    "Nabu Casa temporarily disabled Home Assistant Link remote access for all installations on 2026.12.1 or earlier, notifying users by email.",
+    "Users must update Home Assistant OS, Core, Supervisor, Container, Music Assistant, and ESPHome to the new versions to stay protected.",
+    "No known exploitation has been reported, but the severity warrants immediate action and ongoing monitoring."
+  ],
+  "rewrite": {
+    "title": "Home Assistant Issues Critical Security Patch",
+    "body": "On December 10, 2026, security researchers at Trail of Bits published a advisory exposing critical flaws in the Python library orjson, which Home Assistant relies on for JSON handling. The vulnerabilities could let an attacker execute arbitrary code when processing untrusted data or manipulate the JSON parsing logic, posing a high‑risk surface for any Home Assistant deployment.\n\nIn response, the Open Home Foundation rushed a fix, releasing Home Assistant version 2026.12.2 across all distribution channels. The patch removes the vulnerable orjson dependency and substitutes it with meteorjson, a fork created by Trail of Bits that incorporates the necessary mitigations. The update is available through the standard Settings → Check for updates flow on Home Assistant OS, and it also upgrades the Supervisor automatically. Container users should pull the new image, and owners of related projects—Music Assistant and ESPHome—must apply their respective 2026.12.2 releases.\n\nTo contain any potential abuse while users transition, Nabu Casa disabled remote access via Home Assistant Link for all installations on version 2026.12.1 or older, issuing email alerts to affected accounts. The block is reversible through the Nabu Casa account portal, but users are urged to update immediately before re‑enabling remote connectivity. This temporary disruption has drawn criticism on Hacker News, where commenters note the inconvenience for remote users but praise the swift mitigation.\n\nNo evidence of active exploitation has surfaced, yet the incident underscores the importance of rapid patch cycles in IoT ecosystems. Continuous monitoring will remain essential as the community evaluates the broader impact of the orjson flaw on third‑party integrations and future security postures.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 2652
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
