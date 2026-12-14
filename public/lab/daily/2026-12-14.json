@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-14",
+  "generatedAt": "2026-12-14T00:43:48.112Z",
+  "article": {
+    "title": "Google Fi adds Verizon as a second 5G network",
+    "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+    "source": "blog.google",
+    "selectedAt": "2026-12-14T00:43:45.083Z",
+    "publishedAt": "2026-12-13T18:56:23.000Z",
+    "hn": {
+      "id": 50879762,
+      "score": 159,
+      "comments": 111
+    }
+  },
+  "takeaways": [],
+  "summary": "Google Fi is debuting a “super network” that automatically toggles between two U.S. 5G carriers and millions of encrypted Wi‑Fi hotspots, starting with Pixel 9 and newer devices. The upgrade, offered at no extra charge, aims to boost speed, coverage and reliability for both domestic and international users.",
+  "keyPoints": [
+    "Super network launches today on Pixel 9+ and will later expand to select Samsung (One UI 9+) and Motorola phones.",
+    "Fi now switches in real time between two of America’s fastest 5G networks (Verizon and T‑Mobile) plus Wi‑Fi Auto Connect+ in millions of venues.",
+    "Promotional bundle: $500 instant discount, $599 in monthly credits, and a $10/mo service credit for two years with Unlimited Premium when buying a Pixel 11 Pro (offer ends 11/18/2026).",
+    "Existing Pixel users get 50% off select unlimited plans for 12 months (ends 12/1/2026).",
+    "International data caps: up to 50 GB per person on Unlimited Premium, 15 GB on Flexible, with throttling thereafter."
+  ],
+  "rewrite": {
+    "title": "Google Fi Unveils Dual‑5G Super Network",
+    "body": "Google Fi announced a major connectivity upgrade dubbed the “super network,” which automatically routes traffic across two leading U.S. 5G carriers—Verizon and T‑Mobile—while also tapping into millions of secure Wi‑Fi hotspots. The system, powered by the company’s Multiple Enabled Profiles (MEP) eSIM technology, evaluates signal strength in real time and switches to the strongest link, reducing dead zones on highways, rural roads and crowded indoor venues. The feature rolls out immediately to Pixel 9 and newer devices and will later be enabled on select Samsung and Motorola handsets.\n\nThe upgrade is bundled into all Fi plans at no extra cost, including the Unlimited Premium and Flexible tiers. International travelers benefit as well; the network‑switching logic and Wi‑Fi Auto Connect+ work abroad, delivering up to 50 GB of high‑speed data per month on Unlimited Premium and 15 GB on Flexible, after which speeds drop to 256 kbps. Encryption is applied automatically, addressing privacy concerns that have lingered around public Wi‑Fi usage.\n\nTo spur adoption, Google is pairing the launch with a hardware promotion: a $500 instant discount on the Pixel 11 Pro, $599 in monthly credits, and a $10‑per‑month service credit for two years on Unlimited Premium, valid through 11 / 18 / 2026. Existing Pixel owners also receive a 50 % discount on select unlimited plans for a year, ending 12 / 1 / 2026. Analysts on Hacker News note that the dual‑carrier strategy could pressure legacy carriers to improve hand‑off performance, while also raising questions about Fi’s reliance on partner networks for its value proposition. The move positions Fi as a more resilient alternative in a market where coverage gaps and network congestion remain key pain points for consumers.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 4883
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}

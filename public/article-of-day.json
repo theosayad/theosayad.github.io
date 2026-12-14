@@ -1,13 +1,13 @@
 {
-  "title": "Critical security update in Home Assistant 2026.12.2",
-  "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-  "source": "home-assistant.io",
-  "selectedAt": "2026-12-13T01:03:10.980Z",
-  "publishedAt": "2026-12-12T17:04:55.000Z",
+  "title": "Google Fi adds Verizon as a second 5G network",
+  "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+  "source": "blog.google",
+  "selectedAt": "2026-12-14T00:43:45.083Z",
+  "publishedAt": "2026-12-13T18:56:23.000Z",
   "hn": {
-    "id": 50867211,
-    "score": 149,
-    "comments": 124
+    "id": 50879762,
+    "score": 159,
+    "comments": 111
   },
   "rationale": "Auto-picked via HN search across finance keywords."
 }
