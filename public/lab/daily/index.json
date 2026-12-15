@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-14T00:43:48.113Z",
+  "updatedAt": "2026-12-15T06:27:50.446Z",
   "items": [
+    {
+      "slug": "2026-12-15",
+      "title": "Why birth rates are falling",
+      "url": "https://www.publicnotice.co/p/birth-rates-trump-katie-miller",
+      "source": "publicnotice.co",
+      "selectedAt": "2026-12-15T06:27:47.469Z",
+      "publishedAt": "2026-12-14T16:33:46.000Z",
+      "hn": {
+        "id": 50892425,
+        "score": 42,
+        "comments": 212
+      }
+    },
     {
       "slug": "2026-12-14",
       "title": "Google Fi adds Verizon as a second 5G network",
@@ -662,19 +675,6 @@
         "id": 50201259,
         "score": 457,
         "comments": 183
-      }
-    },
-    {
-      "slug": "2026-10-22",
-      "title": "Today's PHP security release, and how we're strengthening security",
-      "url": "https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/",
-      "source": "thephp.foundation",
-      "selectedAt": "2026-10-22T14:27:36.037Z",
-      "publishedAt": "2026-10-21T15:48:56.000Z",
-      "hn": {
-        "id": 50182987,
-        "score": 768,
-        "comments": 383
       }
     }
   ]
