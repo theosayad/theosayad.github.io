@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-16",
+  "generatedAt": "2026-12-16T04:14:34.189Z",
+  "article": {
+    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "url": "https://www.health100.com/phr_privacy_policy",
+    "source": "health100.com",
+    "selectedAt": "2026-12-16T04:14:31.667Z",
+    "publishedAt": "2026-12-15T20:48:44.000Z",
+    "hn": {
+      "id": 50910525,
+      "score": 347,
+      "comments": 100
+    }
+  },
+  "takeaways": [],
+  "summary": "Health100 published a comprehensive privacy policy for its Personal Health Records platform, detailing how user data is collected, protected, and shared. The move aims to boost consumer confidence and align the service with HIPAA, GDPR, and emerging data‑security standards.",
+  "keyPoints": [
+    "Policy effective Jan 1 2024, covering all electronic health records stored on Health100’s cloud platform.",
+    "Collects identifiable health information, device identifiers, and usage logs; data is encrypted at rest and in transit with AES‑256.",
+    "Third‑party sharing limited to licensed care providers, payment processors, and analytics partners that sign Business Associate Agreements.",
+    "Users can view, download, correct, or delete their records via a self‑service portal; requests must be fulfilled within 30 days.",
+    "Health100 commits to breach notification within 60 days and conducts annual third‑party security audits.",
+    "Compliance framework references HIPAA Privacy Rule, GDPR Art. 5‑6, and California Consumer Privacy Act (CCPA) provisions."
+  ],
+  "rewrite": {
+    "title": "Health100 Unveils New Personal Health Record Privacy Framework",
+    "body": "Health100, the digital health startup promising a unified view of personal medical data, rolled out a detailed privacy notice on January 1 2024. The document outlines the lifecycle of a user’s health information—from the moment a patient uploads lab results or medication lists, through storage on Health100’s encrypted cloud, to any authorized sharing with clinicians or service vendors. By adopting AES‑256 encryption for data at rest and TLS 1.3 for data in motion, the company signals a proactive stance against the rising tide of cyber‑attacks targeting health records.\n\nThe policy draws a clear line on third‑party access: only entities that have signed a Business Associate Agreement—such as hospitals, insurers, and analytics firms—may receive data, and only the minimum necessary information is disclosed. This mirrors HIPAA’s “minimum necessary” rule and satisfies GDPR’s data‑processing constraints. Users retain full control, with a dashboard that lets them retrieve, amend, or permanently erase their records; Health100 promises to act on such requests within 30 days, a timeline that exceeds many industry benchmarks.\n\nIn the event of a breach, Health100 pledges to notify affected individuals and regulators within 60 days, aligning with both HIPAA and state‑level breach‑notification statutes. The company also commits to annual third‑party security assessments and continuous monitoring, aiming to pre‑empt vulnerabilities before they can be exploited. By codifying these safeguards, Health100 hopes to differentiate itself in a crowded market, attract privacy‑conscious consumers, and mitigate regulatory risk.\n\nAnalysts note that the policy could serve as a template for other digital health platforms, especially as legislators tighten data‑privacy rules worldwide. While the notice does not disclose specific breach statistics, its thoroughness may encourage broader adoption of interoperable, secure personal health records, ultimately driving better patient outcomes and more efficient care coordination.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 34
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}

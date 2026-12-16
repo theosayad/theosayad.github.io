@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-15T06:27:50.446Z",
+  "updatedAt": "2026-12-16T04:14:34.190Z",
   "items": [
+    {
+      "slug": "2026-12-16",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "source": "health100.com",
+      "selectedAt": "2026-12-16T04:14:31.667Z",
+      "publishedAt": "2026-12-15T20:48:44.000Z",
+      "hn": {
+        "id": 50910525,
+        "score": 347,
+        "comments": 100
+      }
+    },
     {
       "slug": "2026-12-15",
       "title": "Why birth rates are falling",
@@ -662,19 +675,6 @@
         "id": 50217495,
         "score": 245,
         "comments": 65
-      }
-    },
-    {
-      "slug": "2026-10-23",
-      "title": "Jared Kushner Hacked Phone Reveals Secret Negotiations, Millions in Transactions",
-      "url": "https://www.vanityfair.com/story/jared-kushner-hacked-phone-secret-negotiations",
-      "source": "vanityfair.com",
-      "selectedAt": "2026-10-23T14:10:34.806Z",
-      "publishedAt": "2026-10-22T21:24:41.000Z",
-      "hn": {
-        "id": 50201259,
-        "score": 457,
-        "comments": 183
       }
     }
   ]
