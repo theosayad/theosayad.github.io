@@ -1,13 +1,13 @@
 {
-  "title": "AI attack tools are making margin calls on tech debt",
-  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-  "source": "krebsonsecurity.com",
-  "selectedAt": "2026-12-16T19:23:38.061Z",
-  "publishedAt": "2026-12-16T03:26:39.000Z",
+  "title": "Linux privilege escalation on every kernel from v4.20",
+  "url": "https://seclists.org/oss-sec/2026/q4/1214",
+  "source": "seclists.org",
+  "selectedAt": "2026-12-17T15:43:18.424Z",
+  "publishedAt": "2026-12-17T00:04:32.000Z",
   "hn": {
-    "id": 50914441,
-    "score": 454,
-    "comments": 268
+    "id": 50928210,
+    "score": 556,
+    "comments": 233
   },
   "rationale": "Auto-picked via HN search across finance keywords."
 }

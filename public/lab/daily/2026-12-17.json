@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-17",
+  "generatedAt": "2026-12-17T15:43:22.565Z",
+  "article": {
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "source": "seclists.org",
+    "selectedAt": "2026-12-17T15:43:18.424Z",
+    "publishedAt": "2026-12-17T00:04:32.000Z",
+    "hn": {
+      "id": 50928210,
+      "score": 556,
+      "comments": 233
+    }
+  },
+  "takeaways": [],
+  "summary": "A newly disclosed kernel TLS flaw (CVE‑2026‑145930, “Dirty Wrap”) lets any unprivileged user overwrite the page cache of a readable file and gain root on every Linux kernel from v4.20 (2018) up to v7.4‑rc6 (Dec 2026). The bug affects major distributions and containers, prompting an urgent, coordinated patch release.",
+  "keyPoints": [
+    "Vulnerability resides in kTLS’s ring‑buffer handling; a missing cursor check lets send() wrap around and corrupt spliced pages.",
+    "Impacts all kernels v4.20 (23 Dec 2018) through v7.4‑rc6 (6 Dec 2026); fix landed on 14 Dec 2026 and back‑ported to stable releases 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9.",
+    "Exploit works on six major distros with default configs and can be leveraged from containers (Ubuntu 22.04/24.04, SLES 16.1 on AWS) to break out to the host.",
+    "RHEL 8.10 ships a 4.18 kernel with the vulnerable code back‑ported, showing that non‑mainline kernels are also at risk.",
+    "Mitigation until patching: disable the tls module via modprobe (e.g., `install tls /bin/false`) and unload any loaded instance; simple blacklisting is insufficient.",
+    "Public exploit code is available, deterministic on kernels ≥ 6.5, and a race‑condition win in under a second on earlier versions."
+  ],
+  "rewrite": {
+    "title": "Dirty Wrap: Kernel TLS Flaw Grants Root Access",
+    "body": "The Linux kernel’s kTLS subsystem harbors a critical design oversight that was assigned CVE‑2026‑145930 and dubbed “Dirty Wrap.” By exploiting a missing validation step in the ring‑buffer cursor after a splice operation, an attacker can force the kernel’s send() routine to wrap around and write arbitrary data into the page cache of any file the attacker can read. In practice the exploit overwrites the cache of /bin/su, turning the next execution of the set‑uid binary into a root‑privilege escalation vector. The flaw is deterministic on mainline kernels from version 6.5 onward and, on earlier releases, can be won with a sub‑second race condition.\n\nThe bug was introduced with kernel v4.20 on 23 December 2018 and persists through the release candidate v7.4‑rc6 (6 December 2026). A coordinated response saw patches merged on 6 December 2026 and distributed to stable branches on 14 December 2026, covering releases 6.1.195, 6.6.165, 6.12.122, 6.18.68 and 7.3.9. However, the vulnerability also appears in back‑ported kernels such as RHEL 8.10’s 4.18 series, meaning many enterprise environments remain exposed.\n\nSix major Linux distributions were confirmed vulnerable with default configurations, and container‑host breakout is possible on platforms that auto‑load the tls module (e.g., Ubuntu 22.04/24.04 and SLES 16.1 on AWS). Until patched kernels are deployed, administrators should prevent the module from loading (`install tls /bin/false` in modprobe.d) and unload any existing instance, as simple blacklisting does not suffice. The public exploit and detailed write‑up are available, underscoring the urgency for rapid remediation across cloud, on‑prem, and containerized workloads.",
+    "disclaimer": "AI-assisted rewrite based on extracted text and discussion signals."
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 5209
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
