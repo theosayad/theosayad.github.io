@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-17T15:43:22.566Z",
+  "updatedAt": "2026-12-18T15:41:34.416Z",
   "items": [
+    {
+      "slug": "2026-12-18",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "terra.security",
+      "selectedAt": "2026-12-18T15:41:31.152Z",
+      "publishedAt": "2026-12-17T17:43:42.000Z",
+      "hn": {
+        "id": 50939439,
+        "score": 532,
+        "comments": 254
+      }
+    },
     {
       "slug": "2026-12-17",
       "title": "Linux privilege escalation on every kernel from v4.20",
@@ -662,19 +675,6 @@
         "id": 50242939,
         "score": 758,
         "comments": 690
-      }
-    },
-    {
-      "slug": "2026-10-25",
-      "title": "No signs of AI payoff outside the tech sector",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/no-signs-of-ai-payoff-outside-the-tech-sector",
-      "source": "apollo.com",
-      "selectedAt": "2026-10-25T13:39:10.476Z",
-      "publishedAt": "2026-10-24T19:47:19.000Z",
-      "hn": {
-        "id": 50224463,
-        "score": 574,
-        "comments": 604
       }
     }
   ]

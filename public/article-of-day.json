@@ -1,13 +1,13 @@
 {
-  "title": "Linux privilege escalation on every kernel from v4.20",
-  "url": "https://seclists.org/oss-sec/2026/q4/1214",
-  "source": "seclists.org",
-  "selectedAt": "2026-12-17T15:43:18.424Z",
-  "publishedAt": "2026-12-17T00:04:32.000Z",
+  "title": "1Password autofill leaked name, email and partial card numbers",
+  "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+  "source": "terra.security",
+  "selectedAt": "2026-12-18T15:41:31.152Z",
+  "publishedAt": "2026-12-17T17:43:42.000Z",
   "hn": {
-    "id": 50928210,
-    "score": 556,
-    "comments": 233
+    "id": 50939439,
+    "score": 532,
+    "comments": 254
   },
   "rationale": "Auto-picked via HN search across finance keywords."
 }

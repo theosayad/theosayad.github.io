@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-18",
+  "generatedAt": "2026-12-18T15:41:34.415Z",
+  "article": {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "source": "terra.security",
+    "selectedAt": "2026-12-18T15:41:31.152Z",
+    "publishedAt": "2026-12-17T17:43:42.000Z",
+    "hn": {
+      "id": 50939439,
+      "score": 532,
+      "comments": 254
+    }
+  },
+  "takeaways": [],
+  "summary": "Researchers discovered that 1Password’s browser‑extension autofill menu can be probed to extract a user’s name, email address and the first and last four digits of stored cards without any user interaction. The flaw, mitigated in recent extension releases for card numbers and names but still active for emails by default, underscores a side‑channel risk in password‑manager UI design.",
+  "keyPoints": [
+    "The vulnerability allows any webpage visited while the vault is unlocked to infer autofill entries by measuring the menu’s height, a technique derived from DOM‑based clickjacking research presented at DEF CON 33.",
+    "In practice, the attack harvested partial card numbers in roughly 15 seconds and full email addresses in under 30 seconds on the researchers’ test vault.",
+    "1Password patched the card‑digit leak in version 8.12.48.25 and the name leak in version 8.12.50.20; however, email addresses continue to leak when the default ‘Show emails and usernames in autofill suggestions’ setting remains enabled.",
+    "Mitigation requires updating the extension and manually disabling the email‑display setting under Settings → Autofill & Save → Suggestions.",
+    "The issue highlights how UI elements that dynamically filter content can unintentionally expose data through layout side‑channels, prompting broader scrutiny of password‑manager extensions."
+  ],
+  "rewrite": {
+    "title": "1Password Autofill Side‑Channel Exposes Personal Data",
+    "body": "A security analysis revealed that the 1Password browser extension leaks sensitive user information through its autofill dropdown. By exploiting the fact that the dropdown’s height changes as entries are filtered, a malicious webpage can infer whether a guessed string matches any stored credential. The page repeatedly writes characters into its own hidden input, checks the resulting menu size, and iteratively builds up names, email addresses, and the outer four digits of credit‑card numbers. In the researchers’ environment, the first and last four digits of three cards were recovered in about fifteen seconds, and a full email address followed in under thirty seconds, all without any visible interaction.\n\n1Password responded by releasing patches: version 8.12.48.25 stopped the card‑digit exposure, and version 8.12.50.20 eliminated the name leak. The email‑address leak persists because the default setting “Show emails and usernames in autofill suggestions” remains enabled. Users must manually turn this option off after updating the extension to prevent further data extraction.\n\nThe attack leverages a DOM‑based clickjacking technique first demonstrated by Marek Tóth at DEF CON 33, showing that even elements rendered inside a closed shadow root can betray information through layout side‑channels. This finding raises broader concerns for password‑manager developers, who must consider how UI filtering logic might be weaponized. For end‑users, the practical implication is clear: keep the extension up to date, audit autofill settings, and lock the vault when not actively using it to limit exposure.\n\nIf similar side‑channel vectors exist in other extensions, the potential for silent credential harvesting across the web could grow, prompting regulators and security teams to demand stricter privacy safeguards in password‑management tools.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 3269
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
