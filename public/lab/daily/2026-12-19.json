@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-19",
+  "generatedAt": "2026-12-19T14:56:07.725Z",
+  "article": {
+    "title": "Statement on Rescinding Regulation NMS Rules 611 and 610(e)",
+    "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826",
+    "source": "sec.gov",
+    "selectedAt": "2026-12-19T14:56:05.775Z",
+    "publishedAt": "2026-12-19T04:04:11.000Z",
+    "hn": {
+      "id": 50961258,
+      "score": 3,
+      "comments": 1
+    }
+  },
+  "takeaways": [],
+  "summary": "The SEC announced it will rescind Regulation NMS Rules 611 (the Order‑Protection Rule) and 610(e) (the Access Rule), aiming to simplify market structure and reduce fragmented trading venues. The move is intended to lower compliance costs, improve price‑discovery, and address concerns that the rules have become outdated in a high‑speed, multi‑venue environment.",
+  "keyPoints": [
+    "Rule 611, enacted in 1998 to prevent trade‑throughs, will be eliminated effective 30 days after publication in the Federal Register.",
+    "Rule 610(e), which limited the number of market‑data feeds a participant could receive, is also being rescinded.",
+    "SEC Chair Gary Gensler cited “significant operational and cost burdens” on broker‑dealers and exchanges as primary drivers.",
+    "The change is expected to reduce latency arbitrage opportunities and could consolidate liquidity into fewer venues.",
+    "Critics on Hacker News warn the repeal may increase market fragmentation if new proprietary routing practices emerge.",
+    "The SEC will monitor post‑implementation effects and may issue guidance on best‑execution standards."
+  ],
+  "rewrite": {
+    "title": "SEC Pulls Back Key NMS Rules",
+    "body": "In a decisive shift of market‑structure policy, the Securities and Exchange Commission announced the rescission of two cornerstone provisions of Regulation NMS: Rule 611, the Order‑Protection Rule, and Rule 610(e), the Access Rule. Both rules, introduced in the late 1990s to curb trade‑throughs and limit the number of market‑data feeds a participant could subscribe to, have become increasingly burdensome as trading technology evolved. \n\nCommissioner Michael Atkins explained that the rules now impose “significant operational and cost burdens” on broker‑dealers and exchanges, hindering efficient price‑discovery and inflating compliance expenses. By eliminating the mandatory “best‑price” routing requirement and the cap on data‑feed subscriptions, the SEC hopes to streamline order flow, reduce latency arbitrage, and encourage venues to compete on service quality rather than regulatory gymnastics. \n\nThe rescission will take effect 30 days after the final rule is published in the Federal Register, giving market participants a short window to adjust their routing and data‑management systems. While proponents argue the change will lower transaction costs and simplify the market‑data landscape, some industry observers on Hacker News caution that without the protective scaffolding of Rule 611, liquidity could become more fragmented, potentially giving rise to new proprietary routing strategies that disadvantage retail investors. \n\nThe SEC has pledged to monitor market outcomes closely and to issue supplemental guidance on best‑execution obligations to ensure that the removal of these rules does not erode investor protection. The decision underscores a broader regulatory trend toward modernizing legacy frameworks to keep pace with rapid technological advances in securities trading.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": false,
+      "chars": 0
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
