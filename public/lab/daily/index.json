@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-19T14:56:07.726Z",
+  "updatedAt": "2026-12-20T15:11:00.617Z",
   "items": [
+    {
+      "slug": "2026-12-20",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "lukasschwab.me",
+      "selectedAt": "2026-12-20T15:10:58.204Z",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "hn": {
+        "id": 50971112,
+        "score": 879,
+        "comments": 399
+      }
+    },
     {
       "slug": "2026-12-19",
       "title": "Statement on Rescinding Regulation NMS Rules 611 and 610(e)",
@@ -662,19 +675,6 @@
         "id": 50261584,
         "score": 18,
         "comments": 15
-      }
-    },
-    {
-      "slug": "2026-10-27",
-      "title": "NBA announces partnership with prediction markets Kalshi, Polymarket",
-      "url": "https://www.nytimes.com/athletic/7723134/2026/10/26/nba-kalshi-polymarket-agreement-prediction-markets/",
-      "source": "nytimes.com",
-      "selectedAt": "2026-10-27T15:16:23.001Z",
-      "publishedAt": "2026-10-26T15:22:59.000Z",
-      "hn": {
-        "id": 50245322,
-        "score": 70,
-        "comments": 70
       }
     }
   ]

@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-20",
+  "generatedAt": "2026-12-20T15:11:00.615Z",
+  "article": {
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "source": "lukasschwab.me",
+    "selectedAt": "2026-12-20T15:10:58.204Z",
+    "publishedAt": "2026-12-19T22:47:07.000Z",
+    "hn": {
+      "id": 50971112,
+      "score": 879,
+      "comments": 399
+    }
+  },
+  "takeaways": [],
+  "summary": "The author argues that Anthropic’s Claude API is dramatically more expensive per task than competing models, delivering little extra intelligence for the cost. By re‑plotting benchmark data on a linear scale, the analysis shows OpenAI models dominate the $0.25‑$25 price band, while Claude’s only viable option, Fable 5.2, costs over four times more for a modest gain.",
+  "keyPoints": [
+    "Claude’s token pricing matches OpenAI’s ($40 M input, $8 M output), but Claude consumes far more tokens per task, inflating per‑task costs.",
+    "On a linear cost‑vs‑intelligence plot, OpenAI models deliver the best value up to $25 per task; beyond that, Claude Fable 5.2 adds only +0.74 intelligence at 4.3× the price of GPT‑6.3 Astra.",
+    "A cheaper, higher‑performing alternative to Sonnet 5.5 (high) is GPT‑6.3 Sol (max), offering +20 intelligence points at a 38% cost reduction.",
+    "Logarithmic axes in benchmark visualizations obscure true cost differences; providing raw data or linear options would aid decision‑makers.",
+    "Subscription plans may act as loss‑leaders, but the underlying inference compute cost appears reflected in Claude’s API rates."
+  ],
+  "rewrite": {
+    "title": "Claude API: Costly Without Clear Gains",
+    "body": "Developers and enterprises that rely on Anthropic’s Claude models may be overpaying for marginal performance. Although Anthropic’s token rates ($40 M input, $8 M output) mirror OpenAI’s, Claude consumes substantially more tokens to complete the same tasks, driving per‑task expenses far above its rivals. When benchmark results are re‑plotted on a linear scale—rather than the customary logarithmic axis—the disparity becomes stark: OpenAI’s suite dominates the $0.25‑$25 per‑task window, delivering the highest intelligence scores for the lowest spend.\n\nOnly Claude’s Fable 5.2 reaches the Pareto frontier, and it does so by offering a modest +0.74 intelligence boost at 4.3 × the cost of OpenAI’s GPT‑6.3 Astra. For many practical workloads, this premium is hard to justify. The author highlights a concrete substitution: swapping Sonnet 5.5 (high) for GPT‑6.3 Sol (max) yields a 20‑point intelligence increase while cutting costs by 38 %.\n\nThe critique extends to benchmark presentation practices. Logarithmic axes, while keeping cheap models visually distinct, mask real cost differentials for decision‑makers. Providing raw rollout‑level data or toggles for linear visualizations would enable more transparent model selection.\n\nWhile subsidies or subscription structures might explain some pricing gaps, the core issue appears to be Claude’s inefficiency in token usage. As model specialization advances, the market may shift toward role‑specific agents, reducing reliance on monolithic, token‑hungry offerings. Until then, organizations should scrutinize per‑task costs rather than token rates when evaluating AI providers.\n\nIn short, unless a use case uniquely benefits from Claude’s niche capabilities, OpenAI’s models deliver superior intelligence per dollar, and the current Claude pricing strategy seems misaligned with competitive market expectations.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 6125
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
