@@ -1,13 +1,13 @@
 {
-  "title": "Don't pay Claude API rates",
-  "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-  "source": "lukasschwab.me",
-  "selectedAt": "2026-12-20T15:10:58.204Z",
-  "publishedAt": "2026-12-19T22:47:07.000Z",
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+  "source": "danclark.org",
+  "selectedAt": "2026-12-21T18:49:10.597Z",
+  "publishedAt": "2026-12-21T00:41:17.000Z",
   "hn": {
-    "id": 50971112,
-    "score": 879,
-    "comments": 399
+    "id": 50983657,
+    "score": 588,
+    "comments": 217
   },
   "rationale": "Auto-picked via HN search across finance keywords."
 }

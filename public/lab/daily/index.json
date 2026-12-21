@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T15:11:00.617Z",
+  "updatedAt": "2026-12-21T18:49:13.024Z",
   "items": [
+    {
+      "slug": "2026-12-21",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "danclark.org",
+      "selectedAt": "2026-12-21T18:49:10.597Z",
+      "publishedAt": "2026-12-21T00:41:17.000Z",
+      "hn": {
+        "id": 50983657,
+        "score": 588,
+        "comments": 217
+      }
+    },
     {
       "slug": "2026-12-20",
       "title": "Don't pay Claude API rates",
@@ -662,19 +675,6 @@
         "id": 50280864,
         "score": 354,
         "comments": 212
-      }
-    },
-    {
-      "slug": "2026-10-28",
-      "title": "We let our cloud agents query prod (with OIDC, not secrets)",
-      "url": "https://www.formal.ai/blog/cloud-agents-oidc-infrastructure/",
-      "source": "formal.ai",
-      "selectedAt": "2026-10-28T15:53:44.014Z",
-      "publishedAt": "2026-10-27T16:25:12.000Z",
-      "hn": {
-        "id": 50261584,
-        "score": 18,
-        "comments": 15
       }
     }
   ]
