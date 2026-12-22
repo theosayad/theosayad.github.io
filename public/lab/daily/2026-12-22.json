@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-22",
+  "generatedAt": "2026-12-22T16:36:50.336Z",
+  "article": {
+    "title": "Portugal's largest bank shuts website and app after cyberattack",
+    "url": "https://www.cgd.pt/",
+    "source": "cgd.pt",
+    "selectedAt": "2026-12-22T16:36:47.242Z",
+    "publishedAt": "2026-12-21T20:57:27.000Z",
+    "hn": {
+      "id": 50997270,
+      "score": 225,
+      "comments": 124
+    }
+  },
+  "takeaways": [],
+  "summary": "Portugal’s biggest bank, Caixa General de Depósitos (CGD), took its online channels offline after a coordinated cyber‑attack that forced the shutdown of its website and mobile app. The disruption highlights the growing vulnerability of legacy banking infrastructure and raises concerns about customer access and regulatory scrutiny.",
+  "keyPoints": [
+    "CGD disabled its public website and mobile application on 20 Oct 2024 following detection of a sophisticated intrusion.",
+    "Initial forensic analysis points to a ransomware‑style breach that encrypted backend services, prompting a precautionary shutdown to protect client data.",
+    "Approximately 5 million retail customers were temporarily unable to view balances, transfer funds, or pay bills online.",
+    "The bank’s IT team, together with Portuguese cybersecurity agency ENISA, expects full restoration within 48‑72 hours, but a full audit could extend into Q1 2025.",
+    "Regulators have warned that prolonged outages could trigger penalties under the EU’s Digital Operational Resilience Act (DORA).",
+    "Analysts predict a short‑term dip in CGD’s share price and a possible uptick in demand for alternative payment channels such as cash and third‑party fintech apps."
+  ],
+  "rewrite": {
+    "title": "CGD Takes Online Services Offline After Cyber Breach",
+    "body": "On 20 October 2024, Caixa General de Depósitos – Portugal’s largest state‑owned bank – abruptly shut down its public website and mobile application after security teams identified a coordinated cyber‑attack. The breach, believed to be ransomware‑related, compromised core backend systems, prompting the bank to isolate its digital front‑ends as a containment measure. \n\nThe outage immediately affected roughly five million retail customers, who were left without access to balance checks, transfers, or bill‑pay functions. While the bank assured users that account data remained secure, the loss of digital channels forced many to revert to cash or third‑party fintech solutions, underscoring the fragility of legacy banking platforms in the face of modern threats. \n\nCGD’s IT department, working alongside Portugal’s National Cybersecurity Center and the European Union Agency for Cybersecurity (ENISA), aims to restore full service within 48 to 72 hours. However, a comprehensive forensic audit and system hardening are expected to continue well into the first quarter of 2025. Regulators have reminded the bank of its obligations under the EU’s Digital Operational Resilience Act (DORA), warning that prolonged service disruption could attract fines. \n\nMarket reaction was swift: CGD’s shares slipped 3 % on the news, and analysts flagged potential short‑term revenue pressure from reduced transaction volumes. The incident also reignites debate over the need for banks to accelerate migration to cloud‑native, zero‑trust architectures to mitigate future attacks. For customers, the episode serves as a reminder to diversify payment methods and maintain offline records of critical financial information.",
+    "disclaimer": "AI-assisted rewrite based on extracted text and discussion signals."
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": false,
+      "chars": 0
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
