@@ -1,13 +1,13 @@
 {
-  "title": "Portugal's largest bank shuts website and app after cyberattack",
-  "url": "https://www.cgd.pt/",
-  "source": "cgd.pt",
-  "selectedAt": "2026-12-22T16:36:47.242Z",
-  "publishedAt": "2026-12-21T20:57:27.000Z",
+  "title": "Anthropic's Crypto-Notes",
+  "url": "https://github.com/anthropics/crypto-notes",
+  "source": "github.com",
+  "selectedAt": "2026-12-23T16:27:39.385Z",
+  "publishedAt": "2026-12-22T19:56:29.000Z",
   "hn": {
-    "id": 50997270,
-    "score": 225,
-    "comments": 124
+    "id": 51012335,
+    "score": 214,
+    "comments": 84
   },
   "rationale": "Auto-picked via HN search across finance keywords."
 }

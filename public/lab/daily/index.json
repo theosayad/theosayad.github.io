@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-22T16:36:50.337Z",
+  "updatedAt": "2026-12-23T16:27:41.638Z",
   "items": [
+    {
+      "slug": "2026-12-23",
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "source": "github.com",
+      "selectedAt": "2026-12-23T16:27:39.385Z",
+      "publishedAt": "2026-12-22T19:56:29.000Z",
+      "hn": {
+        "id": 51012335,
+        "score": 214,
+        "comments": 84
+      }
+    },
     {
       "slug": "2026-12-22",
       "title": "Portugal's largest bank shuts website and app after cyberattack",
@@ -662,19 +675,6 @@
         "id": 50307219,
         "score": 312,
         "comments": 266
-      }
-    },
-    {
-      "slug": "2026-10-30",
-      "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
-      "url": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
-      "source": "phorion.io",
-      "selectedAt": "2026-10-30T15:46:16.221Z",
-      "publishedAt": "2026-10-30T07:09:12.000Z",
-      "hn": {
-        "id": 50300683,
-        "score": 230,
-        "comments": 328
       }
     }
   ]

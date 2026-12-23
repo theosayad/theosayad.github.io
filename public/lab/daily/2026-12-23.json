@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-23",
+  "generatedAt": "2026-12-23T16:27:41.637Z",
+  "article": {
+    "title": "Anthropic's Crypto-Notes",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "source": "github.com",
+    "selectedAt": "2026-12-23T16:27:39.385Z",
+    "publishedAt": "2026-12-22T19:56:29.000Z",
+    "hn": {
+      "id": 51012335,
+      "score": 214,
+      "comments": 84
+    }
+  },
+  "takeaways": [],
+  "summary": "Anthropic has opened a GitHub repository called “crypto-notes” that shares a collection of informal cryptography research ideas. The material is released under a dual MIT/CC0 license, but the project will not accept pull requests or issues, signaling a one‑way knowledge dump rather than a collaborative effort.",
+  "keyPoints": [
+    "Repo contains rough, unreviewed cryptographic concepts and test vectors, posted \"as is\" without warranty.",
+    "Dual licensing (MIT or CC0 1.0) allows unrestricted reuse, while third‑party excerpts retain their original licenses.",
+    "Anthropic explicitly states that pull requests and issues will not be accepted, limiting community interaction.",
+    "The move highlights growing interest from AI firms in cryptography, potentially accelerating cross‑disciplinary research.",
+    "Critics on Hacker News note the lack of peer review and the risk of propagating insecure designs."
+  ],
+  "rewrite": {
+    "title": "Anthropic Publishes Open Crypto Research Notes",
+    "body": "Anthropic, the AI research organization best known for its language models, has added a new repository to GitHub titled \"crypto-notes.\" The collection is a grab‑bag of preliminary cryptographic ideas, test vectors, and experimental sketches. The authors stress that the content is provided \"as is\" and carries no warranty, underscoring its status as a work‑in‑progress rather than a polished contribution to the field.\n\nAll files are dual‑licensed under either the MIT license or the CC0 1.0 public domain dedication, granting developers broad freedom to reuse the material. Where third‑party content appears—such as published test vectors—the original licensing terms remain in effect. Notably, Anthropic has made it clear that the repository will not accept pull requests or issue reports, positioning the repo as a static knowledge dump rather than an open‑source collaboration platform.\n\nThe release has sparked discussion on Hacker News, where commentators applaud the transparency but warn that the lack of formal peer review could lead to the dissemination of insecure or incomplete cryptographic constructions. Some observers see the move as a signal that AI firms are increasingly investing in cryptographic research to support future model security and data privacy initiatives.\n\nIf the notes inspire further academic or industry work, they could accelerate the integration of advanced cryptographic primitives into AI pipelines. However, the absence of a community feedback loop may limit the practical impact of the repository, leaving the broader cryptography community to vet the ideas independently.\n\nOverall, Anthropic's crypto‑notes serve as a modest yet noteworthy contribution that highlights the intersection of AI and cryptography while raising questions about the best practices for sharing nascent security research.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 454
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
