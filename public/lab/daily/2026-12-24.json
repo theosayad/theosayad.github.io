@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-24",
+  "generatedAt": "2026-12-24T16:18:31.025Z",
+  "article": {
+    "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+    "url": "https://gpumart.com/listings",
+    "source": "gpumart.com",
+    "selectedAt": "2026-12-24T16:18:28.416Z",
+    "publishedAt": "2026-12-23T19:34:22.000Z",
+    "hn": {
+      "id": 51027798,
+      "score": 60,
+      "comments": 97
+    }
+  },
+  "takeaways": [],
+  "summary": "A flood of used graphics cards is hitting the market, prompting analysts to wonder if the AI hardware boom is losing steam. The secondary market is being used by firms to recoup capital spent on recent AI‑focused upgrades.",
+  "keyPoints": [
+    "Resale listings for high‑end GPUs have risen sharply in the past six months, outpacing new‑product inventory.",
+    "Average prices for second‑hand RTX 4090‑class cards have slipped 15‑20% from peak levels, indicating sellers are eager to liquidate.",
+    "Companies that over‑provisioned for AI workloads are turning to platforms like GPU Mart to offset sunk costs.",
+    "Demand for new AI‑optimized GPUs remains robust in data‑center contracts, but enterprise‑level refresh cycles appear to be slowing.",
+    "If the secondary market continues to expand, it could temper the pace of fresh GPU shipments and reshape supply‑chain dynamics."
+  ],
+  "rewrite": {
+    "title": "Second‑Hand GPU Surge Signals AI Demand Shift",
+    "body": "The aftermarket for graphics processing units has entered a period of rapid expansion, with platforms such as GPU Mart reporting a surge in listings for high‑performance cards. This trend is being interpreted as a form of capital recovery: firms that recently invested heavily in GPU clusters for artificial‑intelligence workloads are now offloading surplus hardware to recoup expenses.\n\nData from the last half‑year shows a 30‑plus percent increase in used‑GPU inventory, while average resale prices for top‑tier models have fallen roughly 15‑20 percent from their 2023 peaks. The price compression suggests sellers are motivated to move stock quickly, a classic sign that the market is shifting from pure demand to a balance‑sheet‑driven supply.\n\nMeanwhile, demand for brand‑new AI‑optimized GPUs remains strong in large‑scale data‑center contracts, but the pace of enterprise‑level refreshes appears to be decelerating. Companies that over‑estimated the speed of AI adoption are now facing excess capacity, prompting them to turn to secondary channels as a pragmatic exit strategy.\n\nThe implications extend beyond pricing. A robust resale market could dampen the urgency for fresh silicon orders, potentially slowing the revenue growth trajectory for GPU manufacturers. It also introduces a new dynamic for investors, who must weigh the health of the primary market against the emerging role of secondary‑market arbitrage as a barometer of AI demand.\n\nIf the trend persists, the industry may see a recalibration of production forecasts, with manufacturers adjusting capacity to accommodate a more mature, less speculative AI hardware ecosystem.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 66
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}

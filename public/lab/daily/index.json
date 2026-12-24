@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T16:27:41.638Z",
+  "updatedAt": "2026-12-24T16:18:31.027Z",
   "items": [
+    {
+      "slug": "2026-12-24",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "url": "https://gpumart.com/listings",
+      "source": "gpumart.com",
+      "selectedAt": "2026-12-24T16:18:28.416Z",
+      "publishedAt": "2026-12-23T19:34:22.000Z",
+      "hn": {
+        "id": 51027798,
+        "score": 60,
+        "comments": 97
+      }
+    },
     {
       "slug": "2026-12-23",
       "title": "Anthropic's Crypto-Notes",
@@ -662,19 +675,6 @@
         "id": 50322173,
         "score": 218,
         "comments": 110
-      }
-    },
-    {
-      "slug": "2026-10-31",
-      "title": "Anthropic may not secure investment-grade rating after IPO, Blackstone says",
-      "url": "https://www.ft.com/content/59383c7f-8d82-493f-bf01-d2e862a1018f",
-      "source": "ft.com",
-      "selectedAt": "2026-10-31T15:14:27.122Z",
-      "publishedAt": "2026-10-30T17:27:25.000Z",
-      "hn": {
-        "id": 50307219,
-        "score": 312,
-        "comments": 266
       }
     }
   ]
