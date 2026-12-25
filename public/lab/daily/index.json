@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-24T16:18:31.027Z",
+  "updatedAt": "2026-12-25T16:25:47.993Z",
   "items": [
+    {
+      "slug": "2026-12-25",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "source": "nsarchive.gwu.edu",
+      "selectedAt": "2026-12-25T16:25:45.162Z",
+      "publishedAt": "2026-12-24T17:05:01.000Z",
+      "hn": {
+        "id": 51040075,
+        "score": 282,
+        "comments": 133
+      }
+    },
     {
       "slug": "2026-12-24",
       "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
@@ -662,19 +675,6 @@
         "id": 50335615,
         "score": 269,
         "comments": 342
-      }
-    },
-    {
-      "slug": "2026-11-01",
-      "title": "Brazilian Court Sanctions Lawyers for Prompt Injection in Court Filing",
-      "url": "https://jetstream.security/insights/brazilian-court-sanctions-prompt-injection-filing/",
-      "source": "jetstream.security",
-      "selectedAt": "2026-11-01T15:56:04.516Z",
-      "publishedAt": "2026-11-01T02:19:53.000Z",
-      "hn": {
-        "id": 50322173,
-        "score": 218,
-        "comments": 110
       }
     }
   ]

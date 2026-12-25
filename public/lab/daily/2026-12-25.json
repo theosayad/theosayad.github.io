@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-25",
+  "generatedAt": "2026-12-25T16:25:47.992Z",
+  "article": {
+    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "source": "nsarchive.gwu.edu",
+    "selectedAt": "2026-12-25T16:25:45.162Z",
+    "publishedAt": "2026-12-24T17:05:01.000Z",
+    "hn": {
+      "id": 51040075,
+      "score": 282,
+      "comments": 133
+    }
+  },
+  "takeaways": [],
+  "summary": "Declassified CIA records reveal that the Agency’s Mexico City station funded right‑wing student groups and ran extensive surveillance projects throughout the 1950s‑60s, even after the 1968 Tlatelolco massacre. Ongoing redactions and FOIA exemptions mean many details of these Cold‑War operations remain hidden, raising questions about U.S. influence on Mexican politics and the integrity of the JFK assassination files.",
+  "keyPoints": [
+    "1967 memo warned that CIA‑backed radical right group MURO could cause long‑term backlash despite short‑term harassment gains.",
+    "By 1968 the station was financing far‑right university extremists, intensifying polarization of Mexican student movements.",
+    "The 1978 HSCA request for a 539‑page station history yielded only 227 pages; the full document (1947‑June 30 1969) remains heavily redacted after five declassification reviews (2017‑2025).",
+    "Key operations listed under cryptonyms LIHUFF, LICOAX, LIMIX, LIAGOG, LINOODLE, plus joint phone‑tapping project LIENVOY targeting Soviet, Cuban and Mexican dissident communications.",
+    "CIA officer Anne L. Goodpasture authored the station history, exposing corrupt ties with DFS agents (e.g., LIVESTOCK‑2, LIELEGANT, LIENVOY‑2) who leveraged CIA resources for personal gain.",
+    "Executive Order 14176 (2025) and the JFK Assassination Records Collection Act (1992) mandated release, yet the White House Counsel cites FOIA exemptions to withhold non‑assassination material."
+  ],
+  "rewrite": {
+    "title": "CIA Mexico Station: Hidden Cold‑War Ops",
+    "body": "Newly released portions of the CIA’s Mexico City station history expose a pattern of covert interference in Mexican politics during the height of the Cold War. A 1967 internal memo warned that supporting the radical right‑wing student group MURO offered only fleeting tactical benefits while sowing long‑term instability. By the following year, CIA funds were flowing to far‑right university factions, deepening the polarization that culminated in the 1968 Tlatelolco massacre. \n\nThe station’s archive, a cornerstone of the JFK Assassination Records Collection, lists dozens of covert projects—cryptonyms such as LIHUFF, LICOAX, LIMIX, LIAGOG and LINOODLE—alongside the joint phone‑tapping operation LIENVOY, which surveilled Soviet, Cuban and Eastern‑European diplomatic traffic and Mexican political opponents, including former President Lázaro Cárdenas. \n\nAuthored by veteran officer Anne L. Goodpasture, the history also details the Agency’s uneasy partnership with Mexico’s Federal Security Directorate (DFS). Goodpasture labeled DFS operatives like LIVESTOCK‑2 and the enigmatic LIELEGANT/LIENVOY‑2 as “corrupt extortionists” who exploited CIA resources for personal enrichment, blurring the line between intelligence gathering and outright corruption. Their deep knowledge of CIA assets made it impossible for Washington to terminate operations without jeopardizing its own surveillance network. \n\nDespite internal dissent, the CIA continued to supply technical gear, money and training to Mexican security forces well into the late 1960s. The document’s repeated redactions—despite five declassification rounds (2017, 2022‑2025) and mandates from the 1992 JFK Records Act and Executive Order 14176—signal that significant aspects of U.S. involvement remain concealed, fueling ongoing debate about accountability and the true scope of Cold‑War meddling in Mexico. \n\nHacker News commenters have noted that the persistent black‑outs may reflect a broader effort to shield contemporary diplomatic sensitivities, suggesting that the legacy of these covert actions still reverberates in U.S.–Mexico relations today.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 19983
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
