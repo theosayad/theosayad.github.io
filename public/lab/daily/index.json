@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T15:37:16.781Z",
+  "updatedAt": "2026-12-27T15:59:22.491Z",
   "items": [
+    {
+      "slug": "2026-12-27",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "stepsecurity.io",
+      "selectedAt": "2026-12-27T15:59:19.992Z",
+      "publishedAt": "2026-12-26T17:35:31.000Z",
+      "hn": {
+        "id": 51063954,
+        "score": 211,
+        "comments": 89
+      }
+    },
     {
       "slug": "2026-12-26",
       "title": "London's facial recognition cameras blur the lines between security and privacy",
@@ -662,19 +675,6 @@
         "id": 50364814,
         "score": 84,
         "comments": 64
-      }
-    },
-    {
-      "slug": "2026-11-03",
-      "title": "The SEC Should Block Anthropic's IPO to Protect the Public",
-      "url": "https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/",
-      "source": "techpolicy.press",
-      "selectedAt": "2026-11-03T16:57:06.946Z",
-      "publishedAt": "2026-11-02T22:30:47.000Z",
-      "hn": {
-        "id": 50344919,
-        "score": 384,
-        "comments": 301
       }
     }
   ]

@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-27",
+  "generatedAt": "2026-12-27T15:59:22.489Z",
+  "article": {
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "source": "stepsecurity.io",
+    "selectedAt": "2026-12-27T15:59:19.992Z",
+    "publishedAt": "2026-12-26T17:35:31.000Z",
+    "hn": {
+      "id": 51063954,
+      "score": 211,
+      "comments": 89
+    }
+  },
+  "takeaways": [],
+  "summary": "A Proxmox VE integer‑overflow bug in the spiceterm console emulator (CVE‑2026‑157312) let a user who could open a single container console send an oversized screen size, corrupt memory and execute commands as root on the host. The flaw was disclosed on Dec 17 2026 and patched on Dec 22 2026 with spiceterm 3.4.3 and vncterm 1.9.3, alongside several other critical CVEs.",
+  "keyPoints": [
+    "CVE‑2026‑157312: integer overflow in spiceterm’s resize handling enables host‑root command execution from a container console.",
+    "Discovered by John Jean (Wargan) on Dec 17 2026; fix released Dec 22 2026 (spiceterm 3.4.3, vncterm 1.9.3).",
+    "Exploit works by sending a VD_AGENT_MONITORS_CONFIG message with dimensions > 2560×1440, bypassing bounds checks and overwriting the console buffer.",
+    "No reboot required; updating the two packages stops the overflow. Same update also patches CVE‑2026‑157866 (LibVNCServer), CVE‑2026‑137688 (QEMU guest‑to‑host escape), PSA‑2026‑00141‑1 (PAM auth), and CVE‑2026‑158251 (SDN command injection).",
+    "Mitigation: block inbound port 3128 (SPICE) and restrict port 8006 (noVNC); audit /etc/pve/sdn/subnets.cfg for malicious shell characters.",
+    "LibVNCServer versions 0.9.15 (Homebrew) and Debian bookworm/trixie/sid packages were vulnerable; only programs exposing a VNC server are at risk."
+  ],
+  "rewrite": {
+    "title": "Proxmox Console Bug Grants Host Root Access",
+    "body": "On December 22 2026 Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to close five vulnerabilities in the SPICE and noVNC console stack. The most severe, CVE‑2026‑157312, is an integer‑overflow in spiceterm’s screen‑resize routine. Because spiceterm runs as root on the host, a malicious user who can open the console of a single LXC container can craft a VD_AGENT_MONITORS_CONFIG message that reports an absurd window size. The code forwards the unchecked width and height to spiceterm_resize(), which rounds the values and uses them for buffer allocation. The oversized dimensions bypass later bounds checks, causing text from the attacker’s container shell to be written past the end of the buffer and ultimately allowing arbitrary root‑level commands on the host.\n\nJohn Jean of Wargan reported the issue on December 17 2026. StepSecurity reproduced the memory corruption by compiling spiceterm before and after the fix and confirming that the overflow disappears with the patched binary. The exploit does not require a full code‑execution payload; it simply crashes the console after writing thousands of characters beyond the buffer. The vulnerability traces back to a 2013 commit that removed an assertion limiting window size to 2048 × 2048 pixels, replacing it with a weaker internal limit.\n\nThe same update also patches CVE‑2026‑157866 (a LibVNCServer overflow that grants host root via port 8006), CVE‑2026‑137688 (QEMU guest‑to‑host escape), PSA‑2026‑00141‑1 (PAM privilege escalation), and CVE‑2026‑158251 (SDN command injection). Applying the packages does not require a reboot or guest shutdown, but administrators should also block inbound SPICE traffic on port 3128 and restrict access to the noVNC port 8006. Finally, audit SDN subnet configuration files for shell‑injection patterns, as compromised entries can expose the entire cluster.\n\nThe incident underscores the danger of privileged host‑side components that trust client‑supplied dimensions. Regular patch cycles, network segmentation of console ports, and strict role‑based access controls are essential to prevent similar privilege‑escalation paths in virtualization platforms.",
+    "disclaimer": "AI‑assisted rewrite based on extracted text and discussion signals."
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 6899
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
