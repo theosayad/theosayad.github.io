@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-27T15:59:22.491Z",
+  "updatedAt": "2026-12-28T19:56:22.228Z",
   "items": [
+    {
+      "slug": "2026-12-28",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "source": "lava.security",
+      "selectedAt": "2026-12-28T19:56:20.137Z",
+      "publishedAt": "2026-12-28T17:00:54.000Z",
+      "hn": {
+        "id": 51090466,
+        "score": 222,
+        "comments": 55
+      }
+    },
     {
       "slug": "2026-12-27",
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
@@ -662,19 +675,6 @@
         "id": 50369146,
         "score": 130,
         "comments": 135
-      }
-    },
-    {
-      "slug": "2026-11-04",
-      "title": "Debian apt security update: man-in-the-middle arbitrary code execution",
-      "url": "https://lists.debian.org/debian-security-announce/2026/msg00526.html",
-      "source": "lists.debian.org",
-      "selectedAt": "2026-11-04T17:01:07.281Z",
-      "publishedAt": "2026-11-04T12:46:58.000Z",
-      "hn": {
-        "id": 50364814,
-        "score": 84,
-        "comments": 64
       }
     }
   ]

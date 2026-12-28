@@ -1,13 +1,13 @@
 {
-  "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-  "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-  "source": "stepsecurity.io",
-  "selectedAt": "2026-12-27T15:59:19.992Z",
-  "publishedAt": "2026-12-26T17:35:31.000Z",
+  "title": "Major breach of Ansible's official registry",
+  "url": "https://lava.security/blog/ansible-galaxy-compromise",
+  "source": "lava.security",
+  "selectedAt": "2026-12-28T19:56:20.137Z",
+  "publishedAt": "2026-12-28T17:00:54.000Z",
   "hn": {
-    "id": 51063954,
-    "score": 211,
-    "comments": 89
+    "id": 51090466,
+    "score": 222,
+    "comments": 55
   },
   "rationale": "Auto-picked via HN search across finance keywords."
 }

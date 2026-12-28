@@ -1,0 +1,41 @@
+{
+  "slug": "2026-12-28",
+  "generatedAt": "2026-12-28T19:56:22.226Z",
+  "article": {
+    "title": "Major breach of Ansible's official registry",
+    "url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "source": "lava.security",
+    "selectedAt": "2026-12-28T19:56:20.137Z",
+    "publishedAt": "2026-12-28T17:00:54.000Z",
+    "hn": {
+      "id": 51090466,
+      "score": 222,
+      "comments": 55
+    }
+  },
+  "takeaways": [],
+  "summary": "Lava Security discovered a zero‑day flaw in Ansible Galaxy that was exploited on Dec 7 2026, allowing attackers to push malicious updates to trusted collections. Red Hat confirmed the breach, took the registry offline, and warned users to verify any downloads made since the attack.",
+  "keyPoints": [
+    "Zero‑day vulnerability in Ansible Galaxy’s production infrastructure exploited on Dec 7 2026.",
+    "Red Hat acknowledged the report on Dec 26 2026 and confirmed the incident on Dec 28, keeping Galaxy offline for investigation.",
+    "Organizations must audit every collection downloaded from Galaxy after Dec 7, including those fetched by CI/CD pipelines, mirrors, or caches.",
+    "Version pinning alone does not guarantee integrity; checksum mismatches should be treated as suspicious.",
+    "Lava recommends using the free Ansible Check tool to scan GitHub‑hosted collections for risky code, misconfigurations, and exposed secrets."
+  ],
+  "rewrite": {
+    "title": "Ansible Galaxy Compromised by Zero‑Day Attack",
+    "body": "Lava Security reported that a critical zero‑day vulnerability in Ansible Galaxy’s production environment was weaponized on Dec 7 2026, enabling threat actors to inject malicious code into the official registry. The breach affects the supply chain of Ansible, an open‑source automation platform used by enterprises to configure servers, network gear, and cloud resources at scale. Because Galaxy hosts thousands of collections and records hundreds of millions of downloads, a compromised package can propagate across data‑center and cloud workloads, potentially granting attackers privileged access to a wide range of systems.\n\nRed Hat’s Product Security team was notified on Dec 26 2026, acknowledged the findings, and publicly confirmed the incident on Dec 28, taking the Galaxy site offline while a forensic investigation proceeds. The company is withholding technical details of the vulnerability pending coordinated disclosure. In the meantime, Lava advises all users to identify any collections pulled from Galaxy since Dec 7—whether manually, via CI/CD pipelines, internal artifact repositories, or third‑party mirrors—and verify their integrity. A mismatched checksum does not automatically prove tampering, but it should be treated as a red flag until explained.\n\nTo mitigate risk, organizations should run the free Ansible Check utility, which scans collections directly from GitHub for insecure code, misconfigurations, and exposed secrets. This tool complements, but does not replace, traditional integrity checks. Even teams that pin collection versions must reassess exposure, as a compromised registry can serve altered binaries under the same version tag. Prompt verification, credential rotation, and heightened monitoring of automation pipelines are essential to contain potential fallout.\n\nThe incident underscores the fragility of software supply chains and the need for continuous validation of third‑party components, especially in environments where a single automation workflow can affect thousands of assets.",
+    "disclaimer": "AI‑assisted rewrite based on extracted text and discussion signals."
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 3750
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
