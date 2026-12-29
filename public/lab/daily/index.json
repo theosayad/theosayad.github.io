@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-28T19:56:22.228Z",
+  "updatedAt": "2026-12-29T17:04:47.246Z",
   "items": [
+    {
+      "slug": "2026-12-29",
+      "title": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "source": "zeldman.com",
+      "selectedAt": "2026-12-29T17:04:45.083Z",
+      "publishedAt": "2026-12-29T03:48:08.000Z",
+      "hn": {
+        "id": 51098599,
+        "score": 184,
+        "comments": 81
+      }
+    },
     {
       "slug": "2026-12-28",
       "title": "Major breach of Ansible's official registry",
@@ -662,19 +675,6 @@
         "id": 50391456,
         "score": 262,
         "comments": 426
-      }
-    },
-    {
-      "slug": "2026-11-05",
-      "title": "BYD doubles its Brazil market share to 9.7% a year after opening its local plant",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-03/china-s-byd-doubles-market-share-in-brazil-with-new-plant-eyed",
-      "source": "bloomberg.com",
-      "selectedAt": "2026-11-05T17:16:38.320Z",
-      "publishedAt": "2026-11-04T17:55:29.000Z",
-      "hn": {
-        "id": 50369146,
-        "score": 130,
-        "comments": 135
       }
     }
   ]

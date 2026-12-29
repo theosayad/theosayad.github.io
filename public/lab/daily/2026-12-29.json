@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-29",
+  "generatedAt": "2026-12-29T17:04:47.244Z",
+  "article": {
+    "title": "Gratitude in the Time of Private Equity",
+    "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+    "source": "zeldman.com",
+    "selectedAt": "2026-12-29T17:04:45.083Z",
+    "publishedAt": "2026-12-29T03:48:08.000Z",
+    "hn": {
+      "id": 51098599,
+      "score": 184,
+      "comments": 81
+    }
+  },
+  "takeaways": [],
+  "summary": "A private‑equity firm bought a long‑standing medical practice, transferred the physicians to NYU Langone, and failed to inform patients or its own pharmacy and insurance subsidiaries. The resulting communication breakdown left a patient unable to refill a life‑saving drug until a frontline staff member intervened, exposing how fragmented ownership can jeopardize care.",
+  "keyPoints": [
+    "PE acquisition of an old practice led to an abrupt move of doctors to NYU Langone without patient notification.",
+    "Patient portals and refill numbers stopped working because the firm did not update its pharmacy and insurer partners.",
+    "A mis‑reported change of prescribing doctor caused the pharmacy to send refill requests to a non‑existent contact.",
+    "The author needed four calls and two automated systems before reaching a helpful NYU Langone employee who secured the prescription.",
+    "The incident illustrates systemic risk when a single PE entity controls the practice, pharmacy chain, and insurance carrier, creating coordination failures.",
+    "Comments on Hacker News note that even the UK’s notoriously criticized NHS does not typically produce such patient‑level chaos."
+  ],
+  "rewrite": {
+    "title": "When Private Equity Disrupts Patient Care",
+    "body": "A private‑equity firm that recently acquired a decades‑old medical practice transferred its physicians to NYU Langone Hospital without warning patients. The move was executed so quickly that the practice’s website still listed doctors on maternity leave, and the new clinic never reached out to its existing roster. As a result, a patient who needed a quarterly visit and a refill of a life‑saving medication found herself stranded.\n\nThe fallout extended beyond the clinic. The practice’s paid‑for web portal, meant to schedule appointments and request refills, stopped functioning, and the pharmacy’s refill number remained tied to the old practice. Because the PE owner also controls the pharmacy chain and an insurance subsidiary, none of the three entities communicated the change, leaving the pharmacy to send text reminders to an outdated number and to a doctor who, in fact, did not exist.\n\nAfter navigating two automated phone trees and making four separate calls, the author finally reached a courteous NYU Langone staff member who promised to have the correct physician issue the refill. The episode underscores a broader concern: when a single private‑equity entity consolidates a practice, pharmacy, and insurer, the lack of independent oversight can produce dangerous coordination gaps that directly affect patient health.\n\nHacker News commenters added perspective, noting that even the United Kingdom’s National Health Service—often criticized as the world’s worst system—doesn’t typically generate this level of patient‑level confusion. The incident serves as a cautionary tale for regulators and investors alike, highlighting the need for transparent transition plans and mandatory patient notification when health‑care assets change hands.",
+    "disclaimer": "AI‑assisted rewrite based on extracted text and discussion signals."
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 4296
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
