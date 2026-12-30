@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-30",
+  "generatedAt": "2026-12-30T20:12:01.536Z",
+  "article": {
+    "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do",
+    "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+    "source": "arstechnica.com",
+    "selectedAt": "2026-12-30T20:11:59.219Z",
+    "publishedAt": "2026-12-30T15:14:17.000Z",
+    "hn": {
+      "id": 51119821,
+      "score": 25,
+      "comments": 8
+    }
+  },
+  "takeaways": [],
+  "summary": "Federal courts are split on whether Kalshi’s sports‑event contracts qualify as swaps, a classification that would shield them from state gambling laws. Recent rulings have forced Kalshi to retreat from several states and could reshape the regulatory landscape for prediction‑market platforms nationwide.",
+  "keyPoints": [
+    "January 2025: Kalshi advertised “100% legal sports trading” in all 50 states, citing CFTC jurisdiction.",
+    "April 6, 2024: 3rd Circuit upheld Kalshi’s swaps argument for New Jersey, but dissent warned the contracts are indistinguishable from sportsbook bets.",
+    "December 4, 2024: Utah court ruled the federal government cannot block state enforcement, leading to civil and criminal actions against Kalshi.",
+    "May 2024: Kalshi cleared Arizona criminal charges but remains barred in Utah and Washington, where a $308 K consumer loss case is pending.",
+    "September 16, 2024: Ninth Circuit granted tribal injunctions, finding Kalshi’s contracts violate the Indian Gaming Regulatory Act.",
+    "Potential ripple effect on DraftKings, FanDuel, and Polymarket, which operate “prediction” platforms in jurisdictions where sports betting is prohibited."
+  ],
+  "rewrite": {
+    "title": "Kalshi’s Legal Battle Redraws Prediction‑Market Map",
+    "body": "Kalshi, the market leader in U.S. prediction trading, built its 2025 launch on the premise that its sports‑event contracts are regulated by the Commodity Futures Trading Commission, not by state gambling statutes. The company’s strategy relied on a broad reading of the Commodity Exchange Act, arguing that its contracts are swaps—a classification that grants federal preemption over state law. However, a series of appellate decisions have eroded that shield.\n\nIn April 2024, the Third Circuit ruled in Kalshi’s favor for New Jersey, declaring the contracts swaps and thus outside state gambling jurisdiction. The majority leaned on the CFTC’s exclusive authority, while the dissent warned that rebranding bets as “event contracts” is a legal sleight of hand. The split opinion left the door open for other courts to interpret the contracts differently.\n\nSubsequent rulings in Utah and Washington have taken the opposite view. Utah’s December 2024 decision held that the contracts lack the economic nexus required for swap status, allowing the state to pursue both civil and criminal actions. A similar injunction in Washington forced Kalshi to geofence its platform after a consumer lost more than $300,000. The Ninth Circuit also sided with two California tribes, finding the contracts violate the Indian Gaming Regulatory Act regardless of nomenclature.\n\nThese outcomes threaten Kalshi’s nationwide rollout and signal a broader regulatory tightening for prediction‑market operators. Companies like DraftKings, FanDuel, and Polymarket, which currently offer “prediction” products in gambling‑restricted states, may need to redesign their offerings or accept state licensing and tax obligations. The legal uncertainty could dampen investor enthusiasm and slow the growth of a market that was projected to exceed $5 billion by 2027.\n\nKalshi’s request for a Supreme Court pause, citing pending CFTC rulemaking, underscores the high stakes: a definitive ruling could either cement a federal‑centric framework for derivative‑style betting or reaffirm state police power over gambling, reshaping the industry’s future.",
+    "disclaimer": "AI-assisted rewrite based on extracted text and discussion signals."
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 8302
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
