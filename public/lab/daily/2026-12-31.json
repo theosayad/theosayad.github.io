@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-31",
+  "generatedAt": "2026-12-31T17:04:23.243Z",
+  "article": {
+    "title": "Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "source": "csrc.nist.gov",
+    "selectedAt": "2026-12-31T17:04:20.944Z",
+    "publishedAt": "2026-12-30T22:47:32.000Z",
+    "hn": {
+      "id": 51125724,
+      "score": 664,
+      "comments": 420
+    }
+  },
+  "takeaways": [],
+  "summary": "NIST is fast‑tracking the shift from RSA and elliptic‑curve cryptography to post‑quantum standards after quantum‑computing progress and new cryptanalytic attacks, as mandated by Executive Order 14412. The agency’s updated timeline forces federal and private entities to replace vulnerable algorithms with ML‑KEM, ML‑DSA and SLH‑DSA by the dates listed on its transition page.",
+  "keyPoints": [
+    "Executive Order 14412 (2024) mandates urgent migration to post‑quantum cryptography (PQC).",
+    "NIST’s transition page now supersedes SP 800‑131A and NIST IR 8547, listing concrete deprecation dates for RSA and ECC.",
+    "Approved PQC standards: ML‑KEM (FIPS 203), ML‑DSA (FIPS 204) and SLH‑DSA (FIPS 205).",
+    "Recent breakthroughs from U.S. frontier labs have reduced the security margin of traditional public‑key schemes.",
+    "Organizations must update cryptographic modules, validate compliance via the Cryptographic Module Validation Program, and budget for new hardware/software.",
+    "Accelerated adoption is expected to spur a market surge in PQC‑ready chips and create short‑term interoperability challenges."
+  ],
+  "rewrite": {
+    "title": "NIST Accelerates Post‑Quantum Crypto Migration",
+    "body": "The National Institute of Standards and Technology (NIST) has announced an accelerated timeline for retiring quantum‑vulnerable public‑key algorithms such as RSA and elliptic‑curve cryptography (ECC). The move follows a combination of rapid advances toward a cryptanalytically relevant quantum computer and newly disclosed attacks from U.S. frontier labs that erode confidence in traditional schemes. Executive Order 14412, issued in 2024, explicitly calls for an urgent shift to post‑quantum cryptography (PQC) to safeguard federal information systems.\n\nNIST’s updated transition page now replaces the older guidance in SP 800‑131A and NIST IR 8547, providing concrete deprecation dates for each legacy algorithm. The agency has already ratified three PQC standards: ML‑KEM (FIPS 203) for key encapsulation, ML‑DSA (FIPS 204) for digital signatures, and SLH‑DSA (FIPS 205) as an alternative signature scheme. These algorithms are slated to become the default for new federal deployments and are strongly recommended for private‑sector adoption.\n\nThe implications are immediate and far‑reaching. All organizations that rely on RSA or ECC for TLS, VPNs, code signing, or PKI must begin a systematic replacement program, including re‑validation of cryptographic modules through NIST’s Cryptographic Module Validation Program. The transition will drive demand for PQC‑compatible hardware, prompting chip manufacturers to integrate lattice‑based primitives into next‑generation processors. Short‑term interoperability issues are expected as legacy systems coexist with PQC‑enabled endpoints, requiring careful risk management and phased rollouts.\n\nBeyond compliance, the shift positions the U.S. to pre‑empt quantum‑based espionage and aligns with global efforts to standardize quantum‑resistant security. Companies that move early stand to gain a competitive edge, while laggards risk exposure to emerging cryptanalytic threats and potential regulatory penalties.",
+    "disclaimer": "AI-assisted rewrite based on extracted text + discussion signals"
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 1958
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}
