@@ -1,0 +1,41 @@
+{
+  "slug": "2027-01-01",
+  "generatedAt": "2027-01-01T17:15:21.656Z",
+  "article": {
+    "title": "Plaud – Cybersecurity Incident",
+    "url": "https://security.plaud.ai/notice",
+    "source": "security.plaud.ai",
+    "selectedAt": "2027-01-01T17:15:19.178Z",
+    "publishedAt": "2026-12-31T23:32:05.000Z",
+    "hn": {
+      "id": 51140232,
+      "score": 52,
+      "comments": 19
+    }
+  },
+  "takeaways": [],
+  "summary": "Plaid disclosed that on Dec 15 2026 it detected unauthorized activity in a limited segment of its AWS storage, affecting recordings, transcriptions and AI summaries for a subset of customer workspaces. The breach was contained, no misuse has been proven, and Plaid says operations remain uninterrupted, but the incident raises questions about data‑security practices in AI‑driven SaaS platforms.",
+  "keyPoints": [
+    "Dec 15 2026: Plaid identified suspicious access to a small portion of its AWS cloud storage.",
+    "Dec 31 2026: Investigation concluded that only certain files—recordings, transcriptions, AI‑generated summaries—were accessed for a limited set of customers.",
+    "Plaid shut down the breach, notified law enforcement, hired independent cybersecurity firms, and confirmed remediation of the AWS segment.",
+    "No evidence yet that the exposed data was misused; Plaid urges customers to enable two‑step verification and remain vigilant against phishing.",
+    "Hacker News commenters note the breach underscores the growing risk of AI‑targeted attacks and call for clearer, real‑time breach disclosures."
+  ],
+  "rewrite": {
+    "title": "Plaid AI Data Breach Contained After Dec 2026 Attack",
+    "body": "On December 15, 2026, Plaid’s security team flagged anomalous activity in a narrow slice of its Amazon Web Services storage. The company immediately halted the intrusion, engaged law‑enforcement, and brought in independent cybersecurity specialists to assess the scope. By the end of the month, on December 31, investigators determined that the breach exposed a limited collection of customer‑generated content—specifically audio recordings, their transcriptions, and AI‑summarized notes—within a subset of workspaces. Plaid stresses that it has found no proof the data was further exploited, but it cannot rule out future misuse.\n\nOperationally, Plaid reports that its devices and global services continued without interruption, and the compromised AWS segment has been fully remediated. To bolster defenses, the firm is rolling out additional safeguards, including mandatory two‑step verification and optional authenticator‑app support, at no extra cost to users. Customers are being notified in stages; those in team workspaces should consult their administrators for status updates. Plaid also warns against phishing attempts masquerading as breach communications, urging users to verify any contact through the official security portal.\n\nThe incident arrives amid a broader wave of AI‑driven cyber threats, a point highlighted by several Hacker News commenters who argue that SaaS providers must adopt more transparent, real‑time breach reporting. While Plaid’s swift containment may limit immediate financial fallout, the episode could invite regulatory scrutiny over data‑processor responsibilities and prompt enterprises to reassess reliance on third‑party AI transcription services. The longer‑term impact will hinge on how quickly Plaid can demonstrate robust, verifiable security controls to restore customer confidence.",
+    "disclaimer": "AI‑assisted rewrite based on extracted text and discussion signals."
+  },
+  "highlights": [],
+  "meta": {
+    "extract": {
+      "ok": true,
+      "chars": 6276
+    },
+    "ai": {
+      "enabled": true,
+      "generated": true
+    }
+  }
+}

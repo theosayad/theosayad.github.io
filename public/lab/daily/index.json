@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-31T17:04:23.244Z",
+  "updatedAt": "2027-01-01T17:15:21.657Z",
   "items": [
+    {
+      "slug": "2027-01-01",
+      "title": "Plaud – Cybersecurity Incident",
+      "url": "https://security.plaud.ai/notice",
+      "source": "security.plaud.ai",
+      "selectedAt": "2027-01-01T17:15:19.178Z",
+      "publishedAt": "2026-12-31T23:32:05.000Z",
+      "hn": {
+        "id": 51140232,
+        "score": 52,
+        "comments": 19
+      }
+    },
     {
       "slug": "2026-12-31",
       "title": "Cryptographic Algorithm Transitions",
@@ -662,19 +675,6 @@
         "id": 50426899,
         "score": 118,
         "comments": 126
-      }
-    },
-    {
-      "slug": "2026-11-08",
-      "title": "Show HN: Coldframe, a honeypot that poses as a supermarket fridge controller",
-      "url": "https://github.com/hedgerow-dev/coldframe",
-      "source": "github.com",
-      "selectedAt": "2026-11-08T15:53:43.524Z",
-      "publishedAt": "2026-11-07T17:27:30.000Z",
-      "hn": {
-        "id": 50406292,
-        "score": 264,
-        "comments": 62
       }
     }
   ]
